@@ -4,7 +4,7 @@ The website of Kyne Robotics: [kynerobotics.com](https://kynerobotics.com)
 
 Kyne Robotics runs community events for people who build robots: founders, engineers, researchers, students and
 enthusiasts. They meet over badminton, padel, a running club and private cinema screenings, in London and
-Manchester from 2027. The site explains the events and runs the waitlist.
+Manchester from 2027. The site explains the events, takes applications to join and signs people up for updates.
 
 ## Pages
 
@@ -13,12 +13,16 @@ Manchester from 2027. The site explains the events and runs the waitlist.
 | Home | `index.html` |
 | Community | `community.html` |
 | What we do | `activities.html` |
-| Join the waitlist | `join.html` |
+| Apply to join | `join.html` |
 | Contact | `contact.html` |
 | Projects | `work.html` |
 | Project: Fragrance Castle | `work-fragrance-castle.html` |
 | Project: AgiBot G2 pack-off cell | `work-packoff-cell.html` |
 | Project: WardZero | `work-wardzero.html` |
+| Privacy policy | `privacy.html` |
+| Cookie policy | `cookies.html` |
+| Your data rights | `your-data.html` |
+| Terms of use | `terms.html` |
 
 ## Run it locally
 
@@ -37,20 +41,30 @@ Then open http://localhost:8000.
 | `*.html` | One file per page |
 | `partials/` | The shared header and footer |
 | `assets/css/site.css` | All styles |
-| `assets/js/site.js` | Navigation, video playback, the contact form and the waitlist forms |
+| `assets/js/site.js` | Navigation, video playback, the contact form, and the application and updates forms |
+| `assets/fonts/` | The typefaces, served from the site itself |
+| `assets/img/stickers/` | The stickers |
 | `assets/img/community/` | Line drawings of the courts, the running route, the cinema and a network of people |
 | `assets/media/` | Images and video clips from the robotics projects |
 | `tools/` | Small scripts for maintaining the site |
 
 The header and footer are kept in `partials/` and copied into every page with
 `python3 tools/sync_partials.py`. `tools/build_art.py` redraws the line art in `assets/img/community/`,
+`tools/build_stickers.py` redraws the stickers and the court lines behind each page heading,
 `tools/build_media.sh` rebuilds the web versions of the project media, and `tools/export_copy.py` collects the
 text of every page into `docs/COPY.md`.
 
-## Waitlist
+## Applications and updates
 
-The waitlist forms post to a [Kit](https://kit.com) form. The form ID is in the `data-kit-form` attribute of
-each form, and Kit stores each person's city, role and interests in custom fields with those names.
+Both forms post to a [Kit](https://kit.com) form. The form ID is in the `data-kit-form` attribute of each form, and
+Kit stores each answer in a custom field with the same key as the input's name. Questions that only apply to some
+people, such as university or workplace, are shown with `data-show-if`.
+
+## Privacy
+
+The site sets no cookies and has no analytics. Fonts, images and video are served from the site. If you change what
+a form collects or where it goes, update `privacy.html` and its date in the same change, along with the
+`privacy_notice` value in the forms, which records the version each person saw.
 
 ## Credits
 
@@ -68,7 +82,8 @@ The project images and clips are simulation renders: Fragrance Castle (from the 
 - NVIDIA Isaac for Healthcare assets: Apache 2.0
 - NVIDIA Isaac Sim hospital building: NVIDIA Limited Use Content
 
-Typefaces: Geist and Geist Mono, under the SIL Open Font License.
+Typefaces: Red Hat Display and Red Hat Text, with Bungee for the sticker lettering, all under the SIL Open Font
+License. The licence for the Red Hat fonts is in `assets/fonts/OFL.txt`.
 
 ## Contact
 

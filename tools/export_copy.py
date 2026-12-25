@@ -13,12 +13,16 @@ PAGES = [
     ("index.html", "Home"),
     ("community.html", "Community"),
     ("activities.html", "What we do"),
-    ("join.html", "Join the waitlist"),
+    ("join.html", "Apply to join"),
     ("contact.html", "Contact"),
     ("work.html", "Projects"),
     ("work-fragrance-castle.html", "Project: Fragrance Castle"),
     ("work-packoff-cell.html", "Project: AgiBot G2 pack-off cell"),
     ("work-wardzero.html", "Project: WardZero"),
+    ("privacy.html", "Privacy policy"),
+    ("cookies.html", "Cookie policy"),
+    ("your-data.html", "Your data rights"),
+    ("terms.html", "Terms of use"),
     ("404.html", "Page not found"),
 ]
 SKIP = {"script", "style", "svg", "head", "select", "video"}
@@ -80,7 +84,7 @@ class CopyParser(HTMLParser):
         if kind == "button":
             self.out.append(f"[{text}]")
         elif kind == "label":
-            self.out.append(f"*{text.upper()}*")
+            self.out.append(f"*{text}*")
         elif kind == "strong":
             self.out.append(f"**{text}**")
         elif kind == "dt":

@@ -12,11 +12,9 @@
   <meta property="og:url" content="https://kynerobotics.com/community.html">
   <link rel="canonical" href="https://kynerobotics.com/community.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#07080d">
+  <meta name="theme-color" content="#151021">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/red-hat-display.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body data-page="community">
@@ -35,7 +33,7 @@
     <svg class="brand__word" viewBox="0 0 452 191" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M4.0,95.5L4.0,4.0L22.5,4.0L41.0,4.0L41.0,40.5L41.0,77.0L53.0,77.0L65.0,77.0L65.0,40.5L65.0,4.0L83.6,4.0L102.1,4.0L101.8,41.8C101.5,78.2 101.4,79.6 99.3,83.5C96.6,88.5 92.5,92.5 88.1,94.3C84.8,95.7 84.8,95.8 86.9,96.5C90.4,97.6 96.9,103.8 99.3,108.4C101.4,112.4 101.5,113.7 101.8,149.8L102.1,187.0L83.6,187.0L65.0,187.0L65.0,150.5L65.0,114.0L53.0,114.0L41.0,114.0L41.0,150.5L41.0,187.0L22.5,187.0L4.0,187.0L4.0,95.5ZM149.3,185.6C138.7,182.2 131.7,175.9 126.6,165.0C123.6,158.7 123.5,157.9 123.2,142.8L122.8,127.0L141.4,127.0L160.0,127.0L160.0,139.0L160.0,151.0L172.0,151.0L184.0,151.0L184.0,132.6L184.0,114.2L168.2,113.8C154.9,113.4 151.6,113.0 146.5,111.1C138.4,108.0 129.3,98.8 125.9,90.5C123.5,84.6 123.5,84.0 123.2,44.2L122.9,4.0L141.4,4.0L160.0,4.0L160.0,40.5L160.0,77.0L172.0,77.0L184.0,77.0L184.0,40.5L184.0,4.0L202.5,4.0L221.1,4.0L220.8,81.7L220.5,159.5L217.8,165.2C214.1,173.1 208.0,179.4 200.1,183.3L193.6,186.5L173.5,186.7C158.9,186.9 152.4,186.6 149.3,185.6ZM242.0,113.0C242.0,62.2 242.4,37.4 243.1,33.8C246.1,19.9 254.4,10.6 267.8,6.1C273.0,4.3 276.4,4.0 290.8,4.0C303.4,4.0 309.0,4.4 313.1,5.6C324.2,8.9 332.0,15.5 336.9,25.9L339.5,31.5L339.8,109.2L340.1,187.0L321.5,187.0L303.0,187.0L303.0,113.5L303.0,40.0L291.0,40.0L279.0,40.0L279.0,113.5L279.0,187.0L260.5,187.0L242.0,187.0L242.0,113.0ZM366.1,185.4C360.9,181.7 361.0,183.2 361.0,95.5C361.0,6.1 360.8,8.7 366.9,5.6C369.5,4.2 375.5,4.0 409.0,4.0L448.0,4.0L447.8,22.3L447.5,40.5L422.8,40.8L398.0,41.0L398.0,59.0L398.0,77.0L422.8,77.2L447.5,77.5L447.8,95.8L448.0,114.0L423.0,114.0L398.0,114.0L398.0,132.5L398.0,151.0L423.0,151.0L448.0,151.0L448.0,169.0L448.0,187.0L408.2,187.0C373.1,187.0 368.2,186.8 366.1,185.4Z"/></svg>
   </a>
   <div class="header-cta">
-    <a class="btn btn--accent" href="join.html">Join the waitlist</a>
+    <a class="btn btn--accent" href="join.html">Apply to join</a>
     <button class="menu-toggle" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
       <span class="menu-toggle__bars" aria-hidden="true"></span>Menu
     </button>
@@ -59,66 +57,54 @@
     <a href="contact.html">Contact</a>
     <a href="work.html">Projects</a>
   </nav>
-  <a class="btn btn--accent" href="join.html">Join the waitlist</a>
+  <a class="btn btn--accent" href="join.html">Apply to join</a>
 </div>
 <!-- /@header -->
 <main id="main">
-  <section class="hero hero--sub hero--art" aria-labelledby="hero-title">
-    <div class="hero__media"><img src="assets/img/community/hero-community.svg" alt="" fetchpriority="high"></div>
+  <section class="hero hero--sub" aria-labelledby="hero-title">
     <div class="hero__inner">
       <div class="wrap">
         <div class="hero__content">
-          <p class="eyebrow eyebrow--plain eyebrow--light">Community</p>
           <h1 class="display" id="hero-title">A community for people in robotics, built around sport and film</h1>
           <p class="hero__lead">Kyne Robotics started as a robotics company. From 2027 it also runs community events, so the people building robots in London and Manchester have somewhere to meet outside a conference hall.</p>
         </div>
       </div>
+    </div>
+    <div class="hero__stickers" aria-hidden="true">
+      <img class="sticker" src="assets/img/stickers/battery.svg" alt="" width="490" height="380" style="--r:-8deg;--x:4.5%;--y:16%" draggable="false">
+      <img class="sticker" src="assets/img/stickers/deck.svg" alt="" width="460" height="460" style="--r:8deg;--x:81.5%;--y:44%" draggable="false">
     </div>
   </section>
 
   <section class="section" id="why" aria-labelledby="why-title">
     <div class="wrap">
       <div class="split split--top">
-        <div>
-          <p class="eyebrow">Why Kyne exists</p>
-          <h2 class="h2" id="why-title">Robotics is a small field that rarely gets together outside work</h2>
-        </div>
+        <h2 class="h2" id="why-title">Robotics is a small field that rarely gets together outside work</h2>
         <div class="prose" data-reveal>
           <p>The people building robots in the UK are spread thin, across start-ups and university labs. Most of them meet at conferences a few times a year, between talks.</p>
           <p>Sport and film are easy things to do with people you don't know yet. Kyne puts robotics people on the same court and in the same cinema, and the conversation turns to robots without anyone having to plan it.</p>
-          <p>The events are open to founders, engineers, researchers, students and anyone else who cares about the field. We start in London and Manchester in 2027.</p>
+          <p>We start in London and Manchester in 2027.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--wash" id="feel" aria-labelledby="feel-title">
+  <section class="section section--night" id="feel" aria-labelledby="feel-title">
     <div class="wrap">
-      <div class="feature-head" data-reveal>
-        <p class="eyebrow">How we want it to feel</p>
-        <h2 class="h2" id="feel-title">Easy to walk into on your own</h2>
-      </div>
-      <div class="grid-2">
-        <article class="info-card info-card--white" data-reveal>
-          <p class="info-card__num">01</p>
-          <h3>All levels</h3>
-          <p>Every event works for beginners and regulars alike. Nobody is there to win.</p>
-        </article>
-        <article class="info-card info-card--white" data-reveal>
-          <p class="info-card__num">02</p>
-          <h3>Mixed company</h3>
-          <p>A founder raising a first round can end up on court with a student finishing a robotics degree. That is the point of Kyne.</p>
-        </article>
-        <article class="info-card info-card--white" data-reveal>
-          <p class="info-card__num">03</p>
-          <h3>No pitching</h3>
-          <p>Talk about your work as much as you like, and leave the deck at home.</p>
-        </article>
-        <article class="info-card info-card--dark" data-reveal>
-          <p class="info-card__num">London and Manchester</p>
-          <h3>Starting 2027</h3>
-          <p>Venues and dates go to the waitlist first.</p>
-        </article>
+      <div class="split">
+        <div data-reveal>
+          <h2 class="h2" id="feel-title">Easy to walk into on your own</h2>
+          <div class="rows mt-m">
+            <div><h3>All levels</h3><p>Every event works for beginners and regulars alike. Nobody is there to win.</p></div>
+            <div><h3>Mixed company</h3><p>A founder raising a first round can end up on court with a student finishing a robotics degree.</p></div>
+            <div><h3>No pitching</h3><p>Talk about your work as much as you like, and leave the deck at home.</p></div>
+          </div>
+        </div>
+        <div class="art" data-reveal>
+          <div class="art__frame"><img src="assets/img/community/tile-screenings.svg" alt="Line drawing of a cinema screen and rows of seats, a few of them lit" loading="lazy"></div>
+          <img class="sticker sticker--tr" src="assets/img/stickers/popcorn.svg" alt="" width="480" height="460" style="--r:8deg" loading="lazy">
+          <img class="sticker sticker--bl" src="assets/img/stickers/shuttle.svg" alt="" width="480" height="460" style="--r:-8deg" loading="lazy">
+        </div>
       </div>
     </div>
   </section>
@@ -126,10 +112,7 @@
   <section class="section" id="who" aria-labelledby="who-title">
     <div class="wrap">
       <div class="split split--top">
-        <div>
-          <p class="eyebrow">Who it's for</p>
-          <h2 class="h2" id="who-title">You don't need a robotics job to join</h2>
-        </div>
+        <h2 class="h2" id="who-title">You don't need a robotics job to apply</h2>
         <div class="prose" data-reveal>
           <p>You need to care about the field and want to meet the people in it. The events are for:</p>
           <ul class="checklist checklist--two">
@@ -145,7 +128,33 @@
     </div>
   </section>
 
-  <section class="section section--surface" id="founder" aria-labelledby="founder-title">
+  <section class="section section--surface" id="entry" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="entry-title">How entry works</h2>
+        <p>Entry is selective to begin with, to get a good blend of disciplines and experience in the room. We'll open it up slowly over time.</p>
+      </div>
+      <ol class="steps steps--3">
+        <li class="step" data-reveal>
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3 class="step__title">Apply</h3>
+          <p>Tell us what you do or study, what you have worked on and where you are.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3 class="step__title">We put the mix together</h3>
+          <p>We choose from the applications so that each event has a spread of disciplines and experience.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3 class="step__title">Come along</h3>
+          <p>If you're in, we email you the venues and dates. If it's not yet, we keep your application as entry opens up.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="founder" aria-labelledby="founder-title">
     <div class="wrap">
       <div class="split split--top">
         <div>
@@ -161,30 +170,30 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="projects-title">
-    <div class="wrap">
-      <div class="split">
+      <div class="split mt-l">
         <figure class="split__media media media--cover" data-reveal>
           <img src="assets/media/fragrance/boutique.jpg" alt="An AgiBot G2 humanoid and a mobile robot tray trolley in a simulated perfume boutique" loading="lazy">
         </figure>
         <div class="split__body" data-reveal>
-          <p class="eyebrow">Projects</p>
-          <h2 class="h3" id="projects-title">The robotics work behind Kyne</h2>
+          <h2 class="h3">The robotics work behind Kyne</h2>
           <p>Before the community events, Kyne Robotics built three simulation projects with AgiBot and Unitree humanoids: a perfume warehouse and boutique, a packing cell at the end of a factory line and a UK hospital. The case studies are still online, with what was tested and what was not.</p>
-          <div class="mt-m"><a class="pill-link" href="work.html"><span class="pill-link__label">See the projects</span><span class="pill-link__icon"><span class="dots" aria-hidden="true"></span></span></a></div>
+          <a class="pill-link" href="work.html"><span class="pill-link__label">See the projects</span><span class="pill-link__icon"><span class="dots" aria-hidden="true"></span></span></a>
         </div>
       </div>
     </div>
   </section>
-  <section class="section section--wash-end cta-band" aria-labelledby="cta-title">
+
+  <section class="section section--flush" aria-labelledby="cta-title">
     <div class="wrap">
-      <h2 class="h2" id="cta-title" data-reveal>Join the waitlist</h2>
-      <p data-reveal>Free to join. We'll email you when events start in your city.</p>
-      <div class="actions" data-reveal>
-        <a class="btn btn--accent" href="join.html">Join the waitlist</a>
+      <div class="cta-card" data-reveal>
+        <img class="sticker sticker--tl" src="assets/img/stickers/nut.svg" alt="" width="460" height="460" style="--r:-9deg" loading="lazy">
+        <img class="sticker sticker--br" src="assets/img/stickers/signpost.svg" alt="" width="504" height="450" style="--r:7deg" loading="lazy">
+        <h2 class="h2" id="cta-title">Apply to join</h2>
+        <p>Tell us what you do and what you have worked on. Applying is free.</p>
+        <div class="actions">
+          <a class="btn btn--accent" href="join.html">Apply to join</a>
+          <a class="btn btn--outline" href="index.html#updates">Get updates</a>
+        </div>
       </div>
     </div>
   </section>
@@ -203,6 +212,7 @@
           <ul>
             <li><a href="community.html#why">Why Kyne exists</a></li>
             <li><a href="community.html#who">Who it's for</a></li>
+            <li><a href="community.html#entry">How entry works</a></li>
             <li><a href="community.html#founder">Who runs it</a></li>
           </ul>
         </div>
@@ -218,7 +228,8 @@
         <div>
           <h2><a href="join.html">Join</a></h2>
           <ul>
-            <li><a href="join.html">Join the waitlist</a></li>
+            <li><a href="join.html">Apply to join</a></li>
+            <li><a href="index.html#updates">Get updates</a></li>
             <li><a href="join.html#faq">Questions</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
@@ -233,8 +244,16 @@
           </ul>
         </div>
       </div>
-      <p class="site-footer__legal">Copyright &copy; 2026 Kyne Robotics. London, United Kingdom.
-        <span>Project media shows simulation renders. Third-party assets keep their own licences, listed on each case study.</span></p>
+    </div>
+    <div class="site-footer__legal">
+      <span>Copyright &copy; 2026 Kyne Robotics. London, United Kingdom.</span>
+      <nav class="site-footer__policies" aria-label="Policies">
+        <a href="privacy.html">Privacy</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="your-data.html">Your data rights</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+      <span class="site-footer__note">Project media shows simulation renders. Third-party assets keep their own licences, listed on each case study.</span>
     </div>
   </div>
 </footer>

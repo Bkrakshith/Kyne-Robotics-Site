@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Write the line art in assets/img/community/ as SVG.
 
-Every drawing shares one style: thin periwinkle lines and dots on the night background,
-over a faint dot grid. Court sizes are to scale (badminton 13.40 x 6.10 m, padel 20 x 10 m).
+Every drawing shares one style: thin violet lines on the night background, over a
+faint dot grid, with lime for whatever is moving. Court sizes are to scale (badminton 13.40 x 6.10 m, padel 20 x 10 m).
 
     python3 tools/build_art.py
 """
@@ -13,10 +13,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "img" / "community"
 
-NIGHT = "#07080d"
-LINE = "#9aa0ff"
-SOFT = "#c9d0f2"
-ACCENT = "#6c6cf4"
+NIGHT = "#151021"
+LINE = "#a9a3ff"
+SOFT = "#e4e1ff"
+ACCENT = "#7c74ff"
+LIME = "#d6f24b"
 
 
 def svg(w, h, body, style=""):
@@ -29,7 +30,7 @@ def svg(w, h, body, style=""):
         f'<circle cx="14" cy="14" r="1.2" fill="#ffffff" fill-opacity=".07"/></pattern>'
         f'<radialGradient id="glow"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".9"/>'
         f'<stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></radialGradient>'
-        f'<radialGradient id="wash" cx=".7" cy=".35" r=".75"><stop offset="0" stop-color="#232659" stop-opacity=".85"/>'
+        f'<radialGradient id="wash" cx=".7" cy=".35" r=".75"><stop offset="0" stop-color="#3b2f7a" stop-opacity=".85"/>'
         f'<stop offset="1" stop-color="{NIGHT}" stop-opacity="0"/></radialGradient>'
         f'<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".42"/>'
         f'<stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></linearGradient>'
@@ -61,7 +62,7 @@ def ring(x, y, r=11, width=2.2, color=SOFT, opacity=.8):
             f'stroke-opacity="{opacity}" stroke-width="{width}"/>')
 
 
-def dotted(d, width=5, gap=17, color=SOFT, opacity=.85, cls=""):
+def dotted(d, width=5, gap=17, color=LIME, opacity=.85, cls=""):
     c = f' class="{cls}"' if cls else ""
     return (f'<path{c} d="{d}" fill="none" stroke="{color}" stroke-opacity="{opacity}" stroke-width="{width}" '
             f'stroke-linecap="round" stroke-dasharray="0 {gap}"/>')
@@ -140,7 +141,7 @@ def route(points, closed=True, cls=""):
 
 def river(points, width=60):
     d = catmull(points)
-    return (f'<path d="{d}" fill="none" stroke="#1c1f45" stroke-width="{width}" stroke-linecap="round"/>'
+    return (f'<path d="{d}" fill="none" stroke="#2c2458" stroke-width="{width}" stroke-linecap="round"/>'
             f'<path d="{d}" fill="none" stroke="{LINE}" stroke-opacity=".12" stroke-width="2"/>')
 
 
@@ -167,7 +168,7 @@ def cinema(cx, top, screen_w, rows, seat_gap, row_gap, highlight, seed=7):
             x = cx + radius * math.sin(ang)
             y = centre_y + radius * math.cos(ang)
             if (r, i) in highlight or rnd.random() < 0.06:
-                parts.append(dot(x, y, 7.5, ACCENT, 1, glow=26))
+                parts.append(dot(x, y, 7.5, LIME, 1, glow=26))
             else:
                 parts.append(f'<rect x="{x - 8:.1f}" y="{y - 6:.1f}" width="16" height="12" rx="4" fill="none" '
                              f'stroke="{LINE}" stroke-opacity=".5" stroke-width="1.8"/>')
@@ -191,36 +192,22 @@ def network(x0, y0, x1, y1, n, accents, seed=11, reach=230):
             if d < reach:
                 parts.append(line(a[0], a[1], b[0], b[1], width=1.6, opacity=.45 * (1 - d / reach) + .08))
     for i, (x, y) in enumerate(nodes):
-        parts.append(dot(x, y, 9, ACCENT, 1, glow=36) if i in accents else ring(x, y, r=9, width=2, opacity=.7))
+        parts.append(dot(x, y, 11, LIME, 1, glow=40) if i in accents else ring(x, y, r=9, width=2, opacity=.7))
     return "".join(parts)
 
 
 # ---------- Compositions ----------
 
-MOTION = (
-    ".flight{animation:fly 9s linear infinite}"
-    "@keyframes fly{to{stroke-dashoffset:-340}}"
-    ".pulse{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}"
-    "@keyframes pulse{50%{opacity:.35}}"
-    "@media (prefers-reduced-motion:reduce){.flight,.pulse{animation:none}}"
-)
-
-
-def court_scene(w, h, cx, cy, s, angle, arc=True, out_of_bounds=False, motion=False):
+def court_scene(w, h, cx, cy, s, angle):
     L, W = 13.40 * s, 6.10 * s
     body = [f'<g transform="translate({cx},{cy}) rotate({angle}) translate({-L / 2:.1f},{-W / 2:.1f})">',
             badminton(s),
             players([(L * .17, W * .3), (L * .3, W * .74), (L * .7, W * .24), (L * .84, W * .68)], accent_index=1)]
-    if arc:
-        start = (L * .3, W * .74)
-        end = (L * .9, W * .2) if not out_of_bounds else (L * 1.32, -W * .55)
-        ctrl = (L * .58, -W * 1.05)
-        d = f"M{start[0]:.1f},{start[1]:.1f} Q{ctrl[0]:.1f},{ctrl[1]:.1f} {end[0]:.1f},{end[1]:.1f}"
-        body.append(dotted(d, cls="flight" if motion else ""))
-        body.append(f'<g class="pulse">{dot(end[0], end[1], 8, SOFT, 1, glow=34)}</g>' if motion
-                    else dot(end[0], end[1], 8, SOFT, 1, glow=34))
+    start, ctrl, end = (L * .3, W * .74), (L * .58, -W * 1.05), (L * .9, W * .2)
+    body.append(dotted(f"M{start[0]:.1f},{start[1]:.1f} Q{ctrl[0]:.1f},{ctrl[1]:.1f} {end[0]:.1f},{end[1]:.1f}"))
+    body.append(dot(end[0], end[1], 9, LIME, 1, glow=34))
     body.append("</g>")
-    return svg(w, h, "".join(body), MOTION if motion else "")
+    return svg(w, h, "".join(body))
 
 
 def padel_scene(w, h, cx, cy, s, angle):
@@ -230,7 +217,7 @@ def padel_scene(w, h, cx, cy, s, angle):
             + padel(s)
             + players([(L * .2, W * .28), (L * .22, W * .72), (L * .78, W * .3), (L * .8, W * .7)], accent_index=1)
             + dotted(d_ball, width=4.5, gap=15)
-            + dot(L * .8, W * .03, 7, SOFT, 1, glow=30)
+            + dot(L * .8, W * .03, 9, LIME, 1, glow=30)
             + "</g>")
     return svg(w, h, body)
 
@@ -246,19 +233,8 @@ def cinema_scene(w, h, cx, top, screen_w, rows, highlight, seat_gap=34, row_gap=
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     files = {
-        # Heroes, 1600 x 1000. The drawing sits right of centre, clear of the headline.
-        "hero-home.svg": court_scene(1600, 1000, 1170, 440, 56, -16, motion=True),
-        "hero-community.svg": cinema_scene(1600, 1000, 1200, 230, 500, 7, {(2, 6), (3, 9), (5, 4), (5, 5)}),
-        "hero-activities.svg": padel_scene(1600, 1000, 1210, 470, 38, 14),
-        "hero-join.svg": route_scene(1600, 1000,
-                                     [(x + 80, 300 + (y - 215) * .72) for x, y in
-                                      [(900, 700), (860, 560), (930, 430), (1060, 390), (1110, 250),
-                                       (1270, 215), (1385, 300), (1350, 420), (1465, 520), (1425, 665),
-                                       (1270, 715), (1100, 765)]],
-                                     [(700, 900), (900, 790), (1150, 810), (1400, 740), (1700, 790)]),
-        "hero-contact.svg": svg(1600, 1000, network(820, 120, 1560, 900, 34, {3, 9, 17, 26})),
-        "hero-404.svg": court_scene(1600, 1000, 1040, 560, 54, -10, out_of_bounds=True),
-        # Tiles, 800 x 920
+        # All 800 x 920
+        "tile-people.svg": svg(800, 920, network(70, 70, 730, 850, 27, {2, 7, 12, 18, 23}, reach=250)),
         "tile-badminton.svg": court_scene(800, 920, 400, 470, 50, -64),
         "tile-padel.svg": padel_scene(800, 920, 400, 460, 36, 90),
         "tile-running.svg": route_scene(800, 920,

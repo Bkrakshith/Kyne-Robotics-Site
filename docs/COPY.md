@@ -8,117 +8,99 @@ Shared navigation and footer text is listed once at the end.
 ## Page: Home (`index.html`)
 
 Browser title: Kyne Robotics: a community for people who build robots  
-Meta description: Kyne Robotics runs community events for robotics founders, engineers, students and enthusiasts in London and Manchester, from 2027. Badminton, padel, a running club and private cinema screenings. Join the waitlist.
+Meta description: Kyne Robotics runs community events for robotics founders, engineers, students and enthusiasts in London and Manchester, from 2027. Badminton, padel, a running club and private cinema screenings. Apply to join.
 
-*STARTING IN LONDON AND MANCHESTER IN 2027*
+*London and Manchester, from 2027*
 
 ### A community for people who build robots
 
-Kyne Robotics brings robotics founders, engineers, students and enthusiasts together over badminton, padel, group runs and private film screenings. The waitlist is open now.
+Kyne Robotics brings robotics founders, engineers, students and enthusiasts together over badminton, padel, group runs and private film screenings.
 
-[Join the waitlist]
+[Apply to join]
 
-[What we do]
+[Get updates]
 
-*WHAT WE DO TOGETHER*
+#### What we do together
 
-Badminton doubles Padel in fours Running club Private screenings London 2027 Manchester 2027
+You don't need to be good at any of it. Each one is an easy way to spend a couple of hours with people who build robots.
+
+##### Badminton
+
+Doubles, with partners rotated so you meet someone new each game.
+
+##### Padel
+
+Played in fours on a walled court, and quick to pick up if you have never played.
+
+##### Running club
+
+Group runs at a pace you can hold a conversation at.
+
+##### Private screenings
+
+A cinema screen booked for the community, with time to talk before and after.
 
 #### Robotics people mostly meet at conferences, with a lanyard on and a talk to sit through
 
 Kyne runs community events built around doing something together. You end up playing doubles with a founder you would never have cold-emailed, or running beside a student who is building their first robot arm, and the conversation turns to the work on its own.
 
-*WHAT WE DO*
-
-Badminton 01
-
-Doubles, with partners rotated so you meet someone new each game
-
-Padel 02
-
-Played in fours on a walled court, and quick to pick up if you have never played
-
-Running club 03
-
-Group runs at a pace you can hold a conversation at
-
-Private screenings 04
-
-A cinema screen booked for the community, with time to talk before and after
-
-*WHO IT'S FOR*
+[About the community]
 
 #### Anyone who builds robots, or wants to
-
-*01*
 
 ##### Founders
 
 Running a robotics company or about to start one. Meet other founders hiring the same engineers and fighting the same supply chains.
 
-*02*
-
 ##### Engineers and researchers
 
 Working on anything that ends up in a robot, at a company or in a university lab.
-
-*03*
 
 ##### Students
 
 Studying robotics or something close to it, or building a robot on the side. Meet the people you might work with one day.
 
-*04*
-
 ##### Enthusiasts
 
 You don't work in robotics, but you follow it closely or build things at home. You are welcome too.
 
-*WHERE*
+#### Entry is selective to begin with
 
-#### Starting in two cities
+We want a good blend of disciplines and experience in the room, so for now people apply and we choose. We'll open it up slowly over time.
 
-The first events are in London and Manchester in 2027. Venues and dates go to the waitlist first. If you would like Kyne somewhere else, tell us when you join.
+**Apply**
 
-From 2027 Venues to be announced
+Tell us what you do or study, what you have worked on and where you are.
 
-##### London
+**We put the mix together**
 
-From 2027 Venues to be announced
-
-##### Manchester
-
-*HOW IT WORKS*
-
-#### From the waitlist to your first game
-
-There is nothing to pay to join the waitlist. We'll email you when the first events have dates.
-
-01
-
-**Join the waitlist**
-
-Tell us your name, your city and what you do in robotics. It takes a minute.
-
-02
-
-**Hear first**
-
-When the first events have dates, we email the waitlist with the venues and times.
-
-03
+We choose from the applications so that each event has a spread of disciplines and experience.
 
 **Come along**
 
-Pick the events you like. You don't need to be good at any of them, and you don't need to bring anyone.
+If you're in, we email you the venues and dates. If it's not yet, we keep your application as entry opens up.
 
-#### Join the waitlist
+[Apply to join]
 
-Free to join. We'll email you when events start in your city.
+#### Starting in two cities
 
-[Join the waitlist]
+The first events are in London and Manchester in 2027. If you would like Kyne somewhere else, tell us when you apply.
 
-We'll only email you about Kyne events, and you can unsubscribe from any email. Want to tell us more? Use the full waitlist form .
+##### London
+
+From 2027. Venues to be announced.
+
+##### Manchester
+
+From 2027. Venues to be announced.
+
+#### Get updates by email
+
+Not ready to apply? Leave your email and we'll tell you when events have dates and when entry opens up.
+
+[Get updates]
+
+By signing up you agree to emails from Kyne about its events, including a record of which ones you open. You can unsubscribe from any of them. Our privacy policy has the details.
 
 ---
 
@@ -127,13 +109,9 @@ We'll only email you about Kyne events, and you can unsubscribe from any email. 
 Browser title: Community: Kyne Robotics  
 Meta description: Kyne Robotics runs community events for people in robotics: badminton, padel, a running club and private cinema screenings. London and Manchester, from 2027.
 
-*COMMUNITY*
-
 ### A community for people in robotics, built around sport and film
 
 Kyne Robotics started as a robotics company. From 2027 it also runs community events, so the people building robots in London and Manchester have somewhere to meet outside a conference hall.
-
-*WHY KYNE EXISTS*
 
 #### Robotics is a small field that rarely gets together outside work
 
@@ -141,39 +119,23 @@ The people building robots in the UK are spread thin, across start-ups and unive
 
 Sport and film are easy things to do with people you don't know yet. Kyne puts robotics people on the same court and in the same cinema, and the conversation turns to robots without anyone having to plan it.
 
-The events are open to founders, engineers, researchers, students and anyone else who cares about the field. We start in London and Manchester in 2027.
-
-*HOW WE WANT IT TO FEEL*
+We start in London and Manchester in 2027.
 
 #### Easy to walk into on your own
-
-*01*
 
 ##### All levels
 
 Every event works for beginners and regulars alike. Nobody is there to win.
 
-*02*
-
 ##### Mixed company
 
-A founder raising a first round can end up on court with a student finishing a robotics degree. That is the point of Kyne.
-
-*03*
+A founder raising a first round can end up on court with a student finishing a robotics degree.
 
 ##### No pitching
 
 Talk about your work as much as you like, and leave the deck at home.
 
-*LONDON AND MANCHESTER*
-
-##### Starting 2027
-
-Venues and dates go to the waitlist first.
-
-*WHO IT'S FOR*
-
-#### You don't need a robotics job to join
+#### You don't need a robotics job to apply
 
 You need to care about the field and want to meet the people in it. The events are for:
 
@@ -189,7 +151,23 @@ You need to care about the field and want to meet the people in it. The events a
 
 - Anyone who follows the field closely
 
-*WHO RUNS IT*
+#### How entry works
+
+Entry is selective to begin with, to get a good blend of disciplines and experience in the room. We'll open it up slowly over time.
+
+**Apply**
+
+Tell us what you do or study, what you have worked on and where you are.
+
+**We put the mix together**
+
+We choose from the applications so that each event has a spread of disciplines and experience.
+
+**Come along**
+
+If you're in, we email you the venues and dates. If it's not yet, we keep your application as entry opens up.
+
+*Who runs it*
 
 #### Rakshith Bangalore Kumaraswamy
 
@@ -201,19 +179,19 @@ He built the AgiBot G2 pack-off cell and WardZero, and hosts the Unfiltered Robo
 
 [See the projects]
 
-*PROJECTS*
-
 #### The robotics work behind Kyne
 
 Before the community events, Kyne Robotics built three simulation projects with AgiBot and Unitree humanoids: a perfume warehouse and boutique, a packing cell at the end of a factory line and a UK hospital. The case studies are still online, with what was tested and what was not.
 
 [See the projects]
 
-#### Join the waitlist
+#### Apply to join
 
-Free to join. We'll email you when events start in your city.
+Tell us what you do and what you have worked on. Applying is free.
 
-[Join the waitlist]
+[Apply to join]
+
+[Get updates]
 
 ---
 
@@ -222,13 +200,9 @@ Free to join. We'll email you when events start in your city.
 Browser title: What we do: Kyne Robotics  
 Meta description: Badminton, padel, a running club and private cinema screenings for people in robotics, in London and Manchester from 2027.
 
-*WHAT WE DO*
-
 ### Badminton, padel, a running club and a private cinema
 
 Each one is an easy way to spend a couple of hours with people who build robots. You don't need to be good at any of them.
-
-*01*
 
 #### Badminton
 
@@ -238,8 +212,6 @@ Doubles on indoor courts. We rotate partners between games, so by the end of a s
 
 - Partners rotated between games
 
-*02*
-
 #### Padel
 
 Padel is played in pairs, on a court smaller than a tennis court, with glass walls you can play the ball off. It is quick to pick up, which makes it a good game for four people who have never played together.
@@ -248,8 +220,6 @@ Padel is played in pairs, on a court smaller than a tennis court, with glass wal
 
 - Good for complete beginners
 
-*03*
-
 #### Running club
 
 Group runs at a conversational pace, on routes in London and Manchester. Nobody gets left behind, and the talking carries on after the run.
@@ -257,8 +227,6 @@ Group runs at a conversational pace, on routes in London and Manchester. Nobody 
 - A pace you can talk at
 
 - Beginners welcome
-
-*04*
 
 #### Private screenings
 
@@ -270,80 +238,162 @@ We book a private cinema screen for the community. Some films are about robots a
 
 #### London and Manchester, from 2027
 
-Venues and dates go to the waitlist first. Tell us which activities you want when you join, and we'll plan around the answers.
+Tell us which activities you want when you apply, and we'll plan around the answers.
 
-[Join the waitlist]
+[Apply to join]
+
+[Get updates]
 
 ---
 
-## Page: Join the waitlist (`join.html`)
+## Page: Apply to join (`join.html`)
 
-Browser title: Join the waitlist: Kyne Robotics  
-Meta description: Join the waitlist for Kyne Robotics community events for people in robotics, in London and Manchester from 2027.
+Browser title: Apply to join: Kyne Robotics  
+Meta description: Apply to join Kyne Robotics, a community for people who build robots. Entry is selective to begin with. Events in London and Manchester from 2027.
 
-*LONDON AND MANCHESTER, 2027*
+### Apply to join
 
-### Join the waitlist
+Entry is selective to begin with, so each event has a good blend of disciplines and experience. We'll open it up slowly over time.
 
-Kyne's first events are in London and Manchester in 2027. Join now and we'll email you when they start in your city.
+#### About you
 
-*YOUR DETAILS*
+*First name*
 
-*FIRST NAME*
+*Last name*
 
-*EMAIL*
+*Email*
 
-Field: City
+Field: Where are you based?
 
-*LONDON*
+*London*
 
-*MANCHESTER*
+*Manchester*
 
-*SOMEWHERE ELSE*
+*Somewhere else*
 
-*IF SOMEWHERE ELSE, WHERE?*
+*Which town or city?*
 
-*WHAT DO YOU DO IN ROBOTICS?*
+#### What you do
 
-Field: Which activities interest you?
+Field: Which describes you best?
 
-*BADMINTON*
+*Founder*
 
-*PADEL*
+*Engineer*
 
-*RUNNING CLUB*
+*Researcher*
 
-*PRIVATE SCREENINGS*
+*Student*
 
-We'll only email you about Kyne events, and you can unsubscribe from any email. Your details are stored with Kit, the email service we use.
+*Hobbyist*
 
-[Join the waitlist]
+*Something else*
 
-*WHAT HAPPENS NEXT*
+Field: At the moment I am
 
-- You may get an email asking you to confirm. Confirm it, or we can't send you anything.
+*Studying*
 
-- When the first events have dates, we email the waitlist with the venues and times.
+*Working, or running a company*
 
-- You choose the events you want to come to.
+*University or college*
 
-*QUESTIONS*
+*Course*
 
-hello@kynerobotics.com
+*Year you finish*
 
-Based in London. The first events are in London and Manchester in 2027.
+*Where do you work?*
 
-*QUESTIONS*
+*Your role there*
 
-#### Before you join
+#### Your background
+
+Field: Which areas do you know best?
+
+*Mechanical*
+
+*Electronics*
+
+*Controls*
+
+*Software*
+
+*Machine learning*
+
+*Perception*
+
+*Design*
+
+*Manufacturing*
+
+*Business and operations*
+
+*Something else*
+
+*How much experience do you have in those areas?*
+
+*What have you worked on?*
+
+Past projects, research or things you have built. A few lines is enough, and links are welcome.
+
+*LinkedIn (optional)*
+
+*GitHub or website (optional)*
+
+#### You and Kyne
+
+Field: Which activities would you come to?
+
+*Badminton*
+
+*Padel*
+
+*Running club*
+
+*Private screenings*
+
+*Who would you like to meet? (optional)*
+
+*I am 18 or over.*
+
+*Email me updates about Kyne events too. (optional) We can see which of these emails you open, and you can unsubscribe from any of them.*
+
+When you apply, we keep your answers together as your applicant profile. We use it to choose a mix of people and to write back to you. It is stored with Kit, our email provider, in the United States. Please leave out anything sensitive, such as health details. Our privacy policy explains the rest, including how to see or delete what we hold.
+
+This form needs JavaScript. If yours is turned off, email hello@kynerobotics.com instead.
+
+[Send application]
+
+#### What happens next
+
+- You may get an email asking you to confirm your address. Confirm it, or we can't write back.
+
+- We look at what you do and what you have worked on, and put together a mix of people.
+
+- If you're in, we email you the venues and dates. If it's not yet, we keep your application as entry opens up.
+
+#### Only want the news?
+
+Leave your email and we'll tell you when events have dates and when entry opens up.
+
+[Get updates]
+
+#### Before you apply
+
+**Q:** How do you choose people?
+
+We look for a blend of disciplines and levels of experience, so a room has mechanical people and software people in it, and students as well as founders. A person reads what you send and decides. Being early in your career doesn't count against you.
+
+**Q:** What if I don't get in at first?
+
+We'll open entry up slowly over time. We keep your application for up to 24 months, so you don't need to apply again.
 
 **Q:** Does it cost anything?
 
-Joining the waitlist is free. If an event has a cost, such as a court booking, we'll say so when we announce it.
+Applying is free. If an event has a cost, such as a court booking, we'll say so when we announce it.
 
 **Q:** Do I need to work in robotics?
 
-No. The events are built around people who do, but if you follow the field closely or build things at home, you are welcome.
+No. The events are built around people who do, but if you follow the field closely or build things at home, you are welcome to apply.
 
 **Q:** Do I need to be good at sport?
 
@@ -351,11 +401,15 @@ No. Every activity is open to beginners, and the screenings need no skill at all
 
 **Q:** When and where does it start?
 
-In London and Manchester, in 2027. Venues and dates go to the waitlist first.
+In London and Manchester, in 2027. We'll email the venues and dates.
 
 **Q:** What if I'm not in London or Manchester?
 
-Join anyway and choose Somewhere else. It helps us decide where to go next.
+Apply anyway and choose Somewhere else. It helps us decide where to go next.
+
+**Q:** What do you do with my details?
+
+We use them to choose people for events and to write back to you. We don't sell them, and we don't pass your profile to employers or recruiters. The privacy policy has the detail, and you can ask us to delete your application at any time.
 
 **Q:** Can my company or venue get involved?
 
@@ -368,39 +422,37 @@ Yes. If you run a venue or your company wants to support the events, get in touc
 Browser title: Contact: Kyne Robotics  
 Meta description: Get in touch with Kyne Robotics about venues, partnerships, press or the community events.
 
-*CONTACT*
-
 ### Get in touch
 
-For venues, partnerships, press or a question about the events. If you want to join, the waitlist is the quickest way in.
+For venues, partnerships, press or a question about the events. If you want to join, apply instead.
 
-*MESSAGE*
+#### Send a message
 
-*NAME*
+*Name*
 
-*EMAIL*
+*Email*
 
-*ORGANISATION (OPTIONAL)*
+*Organisation (optional)*
 
-*WHAT IS IT ABOUT?*
+*What is it about?*
 
-*MESSAGE*
+*Message*
 
-We use your details only to reply to your message.
+This opens your own email app, and nothing is stored on this website. We use what you send to reply to you. See our privacy policy .
 
 [Send message]
 
-*DIRECT*
+#### Email us
 
 hello@kynerobotics.com
 
 Based in London. The first events are in London and Manchester in 2027.
 
-*WANT TO JOIN?*
+#### Want to join?
 
-The waitlist takes a minute, and it is the first place we share venues and dates.
+Tell us what you do and what you have worked on, and we'll be in touch.
 
-[Join the waitlist]
+[Apply to join]
 
 ---
 
@@ -409,17 +461,17 @@ The waitlist takes a minute, and it is the first place we share venues and dates
 Browser title: Work: Kyne Robotics  
 Meta description: Two Kyne Robotics projects: an AgiBot G2 pack-off cell for an end-of-line packing station, and WardZero, a simulated UK hospital where a Unitree G1 trains.
 
-*PROJECTS*
+*Projects*
 
 ### Three sites, one way of working
 
 Before the community events, Kyne Robotics built these three projects: a perfume warehouse and boutique, a packing line in a factory and a hospital, with wheeled humanoids in two and a bipedal humanoid in the third. All are at the simulation stage, and each case study says exactly what has and has not been tested.
 
-*RETAIL AND LOGISTICS*
+*Retail and logistics*
 
-*AGIBOT G2*
+*AgiBot G2*
 
-*ISAAC SIM*
+*Isaac Sim*
 
 #### Fragrance Castle
 
@@ -429,11 +481,11 @@ Two humanoids and a mobile robot run a perfume business, from the loading dock t
 
 [Read case study]
 
-*MANUFACTURING*
+*Manufacturing*
 
-*AGIBOT G2*
+*AgiBot G2*
 
-*GENIE SIM*
+*Genie Sim*
 
 #### AgiBot G2 pack-off cell
 
@@ -443,11 +495,11 @@ A wheeled humanoid at the end of a packing line. It picks sealed bags from a tab
 
 [Read case study]
 
-*HEALTHCARE*
+*Healthcare*
 
-*UNITREE G1*
+*Unitree G1*
 
-*ISAAC SIM AND MUJOCO*
+*Isaac Sim and MuJoCo*
 
 #### WardZero
 
@@ -457,7 +509,7 @@ A simulated hospital where robots train before they meet patients. It has a surg
 
 [Read case study]
 
-*WHAT THE PROJECTS HAVE IN COMMON*
+*What the projects have in common*
 
 #### The same habits on every project
 
@@ -481,7 +533,7 @@ Each site comes from one generator file. Tests check reach, clearances and overl
 
 Every figure has a method behind it, and every page has a status section that lists what is still untested.
 
-*NEXT*
+*Next*
 
 #### Meet the people building robots
 
@@ -502,7 +554,7 @@ We are happy to walk you through any of them, including the parts that are not f
 Browser title: Fragrance Castle: Kyne Robotics  
 Meta description: Case study: two AgiBot G2 humanoids and an AMR restock a perfume warehouse, pack online orders and refill a luxury boutique for Fragrance Castle, in a full simulated site built to Singapore building rules.
 
-*CASE STUDY: RETAIL AND LOGISTICS*
+*Case study: retail and logistics*
 
 ### Humanoids from the loading dock to the boutique shelf
 
@@ -526,7 +578,7 @@ NVIDIA Isaac Sim 6.0.1, RTX real-time path tracing
 
 Simulation film. No test on a real robot yet
 
-*THE JOB*
+*The job*
 
 #### One stock of perfume, three ways out of the building
 
@@ -536,7 +588,7 @@ All of this happens in spaces built for people: racks, packing benches and shop 
 
 > Site plan. Generated from the same layout file as the 3D scene. Routes, stations, exits and travel distances.
 
-*THE SITE*
+*The site*
 
 #### A real building, drawn to the fire code
 
@@ -544,7 +596,7 @@ The whole site was built before any robot moved: a 50 × 30 m warehouse hall wit
 
 The layout follows Singapore building rules. The worst travel distance to an exit is 17.4 m in the hall, against a two-way limit of 40 m, and 16.4 m in the boutique, against a one-way limit of 16.7 m. One Python file holds every position, and the drawings, the scene and the tests all read it.
 
-*ROBOTS*
+*Robots*
 
 #### Two G2s, two kinds of hand
 
@@ -554,25 +606,25 @@ G2-H has two Shadow Hand E3M5 five-finger hands. It lifts and opens cartons, pac
 
 > Boutique restock. Tester aside, new boxes behind, tester back in front.
 
-*MASTER CARTON*
+*Master carton*
 
 **8 kg**
 
 12 perfumes in a 32 × 32 × 42 cm carton, under the G2 limit of 10 kg with two arms. The first carton size broke the limit, so the carton was changed.
 
-*SHELF BAND*
+*Shelf band*
 
-**0.30–1.60 m**
+**0.30 to 1.60 m**
 
 pick and place heights in the warehouse, measured on the simulated G2 before the racks were frozen.
 
-*SUCTION HOLD*
+*Suction hold*
 
 **<10 −9 m**
 
 drift of a perfume box on the G2-S suction cup while it moves.
 
-*HOW IT WAS BUILT*
+*How it was built*
 
 #### Every frame is checked before it renders
 
@@ -592,25 +644,25 @@ Isaac Sim renders each shot with RTX real-time path tracing at 1080p and 32 subf
 
 The racks hold 31,200 instanced stock boxes at no extra memory cost. The full film rendered overnight on one RTX 3070 with 8 GB, and a watchdog stops any render job that hangs on the GPU.
 
-*SHOTS THROUGH THE GATE*
+*Shots through the gate*
 
 **16/16**
 
 every shot passed the collision and motion checks with zero exemptions. None was dropped.
 
-*AUTOMATED TESTS*
+*Automated tests*
 
 **314**
 
 on the layout, the assets, the scene assembly and the validator itself.
 
-*FILM*
+*Film*
 
 **120 s**
 
 2,880 frames at 1080p and 24 fps, delivered with stills, a title card and banners.
 
-*THE FILM*
+*The film*
 
 #### Inbound, online order, boutique
 
@@ -624,7 +676,7 @@ A carton arrives and is opened and shelved. An order is picked, packed and seale
 
 > Packing. G2-H packs the order before the tape sealer.
 
-*STATUS*
+*Status*
 
 Simulation film, delivered. All results on this page come from simulation. No real robot did these tasks, and the site plan has not had a professional building review.
 
@@ -632,7 +684,7 @@ In one shot the hand releases a box 16.5 cm above its rest position, because the
 
 The Fragrance Castle name and logo belong to Fragrance Castle. The renders use the AgiBot G2 model from Genie Sim (CC BY-NC-SA 4.0), the Shadow Hand E3M5 from MuJoCo Menagerie (Apache 2.0), Unitree H2 and R1 descriptions (BSD 3-Clause), NVIDIA Isaac Sim character assets, Poly Haven and ambientCG textures (CC0) and NVIDIA Isaac Sim.
 
-*NEXT CASE STUDY*
+*Next case study*
 
 #### AgiBot G2 pack-off cell: a humanoid at the end of a packing line
 
@@ -644,7 +696,7 @@ Ask how it was built, including the parts that are not finished. And if you work
 
 [Get in touch]
 
-[Join the waitlist]
+[Apply to join]
 
 ---
 
@@ -653,7 +705,7 @@ Ask how it was built, including the parts that are not finished. And if you work
 Browser title: AgiBot G2 pack-off cell: Kyne Robotics  
 Meta description: Case study: an AgiBot G2 wheeled humanoid packs sealed bags into cartons at the end of a packing line, in a full simulated end-of-line cell with teleoperation, data generation and training.
 
-*CASE STUDY: MANUFACTURING*
+*Case study: manufacturing*
 
 ### A humanoid at the end of a packing line
 
@@ -677,7 +729,7 @@ AgiBot Genie Sim 3.2 on NVIDIA Isaac Sim 6.0.1
 
 Simulation. No test on a real G2 yet
 
-*THE JOB*
+*The job*
 
 #### A station the size of a person
 
@@ -687,7 +739,7 @@ The bags are soft, the products change and the station is built around a person.
 
 > Cell plan. The G2 drives into the U. Cartons flow from the case erector to the palletiser.
 
-*THE CELL*
+*The cell*
 
 #### A complete end of line, built from one generator
 
@@ -695,7 +747,7 @@ We built a U-shaped cell the robot drives into: the pick table on its left, the 
 
 One Python generator makes the scene and the list of colliders. The motion planner and the tests use the same list, so a moved fixture is a one-line change that every check sees.
 
-*MOTION*
+*Motion*
 
 #### Every move is checked before it runs
 
@@ -705,25 +757,25 @@ The G2 turns its waist first, then moves the arm: +55° to the table, 0° to the
 
 > What the robot sees, 640 × 400. The data recorder and the training use this view.
 
-*DRIVE-IN*
+*Drive-in*
 
 **0.57 cm**
 
 final position error after 2.0 m in 10.3 s, with 0.00° heading error.
 
-*HEAD CLEARANCE*
+*Head clearance*
 
 **0.20 m**
 
 minimum distance from every arm path to the head camera. Paths that come closer are rejected.
 
-*BASE HOLD*
+*Base hold*
 
 **0.43 cm**
 
 base drift while the arms move. Without the hold, a reach can push the base by up to 23 cm.
 
-*DATA AND TRAINING*
+*Data and training*
 
 #### From teleoperation to a training run
 
@@ -741,7 +793,7 @@ A first ACT-style training run on this data took the validation loss from 0.45 t
 
 > Mapping and navigation on the first cell layout, from the two chassis lidars.
 
-*MOBILITY*
+*Mobility*
 
 #### A robot that can leave the cell
 
@@ -749,7 +801,7 @@ With two chassis lidars, the G2 maps the room with slam_toolbox and navigates wi
 
 The cell also includes an interface layer with the AgiBot GDK names, so code written for the real G2 runs on the simulated cell without changes.
 
-*STATUS*
+*Status*
 
 Simulation stage. All results on this page come from simulation. No test on a real G2 is complete.
 
@@ -757,7 +809,7 @@ The bags are rigid placeholders, so the grasp uses an attach and release. Deform
 
 Code: agibot-g2-humanoid-packoff-cell , Apache-2.0, for non-commercial use. The renders use the AgiBot G2 model and GenieSimAssets (CC BY-NC-SA 4.0), AgiBot Genie Sim (MPL 2.0) and NVIDIA Isaac Sim.
 
-*NEXT CASE STUDY*
+*Next case study*
 
 #### WardZero: the hospital where robots train before they meet patients
 
@@ -769,7 +821,7 @@ Ask how it was built, including the parts that are not finished. And if you work
 
 [Get in touch]
 
-[Join the waitlist]
+[Apply to join]
 
 ---
 
@@ -778,7 +830,7 @@ Ask how it was built, including the parts that are not finished. And if you work
 Browser title: WardZero: Kyne Robotics  
 Meta description: Case study: WardZero, a simulated UK hospital with a surgical wing, a ward, an A&E, fire doors and bed lifts, where a Unitree G1 humanoid trains in Isaac Sim and MuJoCo.
 
-*CASE STUDY: HEALTHCARE*
+*Case study: healthcare*
 
 ### WardZero, the hospital where robots train before they meet patients
 
@@ -802,7 +854,7 @@ NVIDIA Isaac Sim and MuJoCo, on one robot interface
 
 Simulation. Open source, Apache-2.0
 
-*THE PROBLEM*
+*The problem*
 
 #### Hospitals are hard places for robots
 
@@ -810,7 +862,7 @@ Hospitals are full of things robots find difficult: self-closing fire doors, bed
 
 WardZero is that somewhere else. Feedback on the first version said lifts and fire doors mattered most, so version 2 adds them, with physics, in both simulators.
 
-*BUILT TO GUIDANCE*
+*Built to guidance*
 
 #### Closer to a real UK hospital
 
@@ -878,7 +930,7 @@ WardZero follows the guidance for robot testing. It is not a certified building 
 
 > Isaac Sim backend. Third-person view, head camera, lidar from above and the 12 leg joints. The walking policy here is a placeholder.
 
-*ONE INTERFACE, TWO SIMULATORS*
+*One interface, two simulators*
 
 #### The same software in MuJoCo, Isaac Sim and on the robot
 
@@ -888,13 +940,13 @@ Everything above the controller is identical in both, and one layout file builds
 
 > MuJoCo hospital world. The fast-physics version of the same building, made from the same layout file.
 
-*ROBOT AGNOSTIC*
+*Robot agnostic*
 
 #### Bring a different robot
 
 The hospital, the safety layer and the navigation stack contain no robot-specific code. A different robot brings its own model, simulator bindings and controller, and inherits everything else.
 
-*CONTROLLER TRAINING*
+*Controller training*
 
 #### 2,048 robots learning at once on one GPU
 
@@ -904,19 +956,19 @@ A teacher policy with privileged data trains a student that uses only the sensor
 
 > Stage A1, before and after. The trained policy stands for the full 11 s test, with a maximum tilt of 2.7°.
 
-*CONTROL RATE*
+*Control rate*
 
 **500 Hz**
 
 motor targets on the robot's own low-level interface, in both simulators.
 
-*STAGE A1 SURVIVAL*
+*Stage A1 survival*
 
 **0.05 → 0.97**
 
 in 39 million steps, about one hour on one RTX 3070.
 
-*MAP COVERAGE*
+*Map coverage*
 
 **96.6 %**
 
@@ -924,7 +976,7 @@ of the floor the robot can reach, mapped during a 60-point route.
 
 > Mode manager and keyboard teleoperation. In HOLD the robot ignores velocity keys until an explicit resume.
 
-*SAFETY AND TELEOPERATION*
+*Safety and teleoperation*
 
 #### Every input goes through one safety layer
 
@@ -934,13 +986,13 @@ Operators can teleoperate the arms and hands from a webcam. MediaPipe tracks the
 
 > Mapping while Nav2 drives. About 5.7 hours of simulated walking, shown in 27 seconds.
 
-*AUTONOMY*
+*Autonomy*
 
 #### A map you can check against the building
 
 slam_toolbox maps the hospital while Nav2 with the MPPI controller drives a 60-point route through the hospital and the surgical wing. Because the simulated building is exact, the map can be scored: 99.6% of wall cells sit within 0.10 m of the Isaac Sim ground truth.
 
-*STATUS*
+*Status*
 
 Simulation stage, in development. All tests used simulation only. No test of the transfer from simulation to a real robot is complete yet.
 
@@ -948,7 +1000,7 @@ Standing (stage A1) is trained. Walking (stage B) and full-body motion tracking 
 
 Code: hospital-sim and its component repositories, Apache-2.0. The renders show third-party assets under their own licences: Lightwheel SimReady (CC BY-NC 4.0), NVIDIA Isaac for Healthcare (Apache 2.0) and the NVIDIA Isaac Sim hospital building (NVIDIA Limited Use Content).
 
-*NEXT CASE STUDY*
+*Next case study*
 
 #### Fragrance Castle: humanoids from the loading dock to the boutique shelf
 
@@ -960,7 +1012,385 @@ Ask how it was built, including the parts that are not finished. And if you work
 
 [Get in touch]
 
-[Join the waitlist]
+[Apply to join]
+
+---
+
+## Page: Privacy policy (`privacy.html`)
+
+Browser title: Privacy policy: Kyne Robotics  
+Meta description: What Kyne Robotics collects when you apply or sign up for updates, why, who handles it, how long we keep it and what your rights are in the UK, the EU and the United States.
+
+### Privacy policy
+
+What we collect when you apply or sign up, why we need it, and how to get it back or have it deleted.
+
+- Who we are
+
+- The short version
+
+- What we collect and why
+
+- How we choose people
+
+- Who handles it for us
+
+- Where it is kept
+
+- How long we keep it
+
+- Keeping it safe
+
+- Your rights
+
+- If you are in the EU or EEA
+
+- If you are in the United States
+
+- Children
+
+- Changes to this policy
+
+In effect from 25 December 2026.
+
+#### Who we are
+
+Kyne Robotics is run by Rakshith Bangalore Kumaraswamy in London, United Kingdom. In this policy, “Kyne” and “we” mean Kyne Robotics. We decide how your information is used, which makes us its controller under UK and EU data protection law.
+
+For anything to do with your information, email hello@kynerobotics.com .
+
+#### The short version
+
+- We collect what you type into our forms, and we use it to run the community.
+
+- People choose who joins. No software scores or rejects applications.
+
+- We don't sell your information, use it for advertising, or pass your profile to employers or recruiters.
+
+- This website sets no cookies and has no analytics or trackers.
+
+- You can see, correct or delete what we hold by sending one email.
+
+#### What we collect and why
+
+What
+
+Why we use it
+
+Legal basis
+
+Your application
+
+Your name, email and location, what you do or study and where, your areas and experience, past projects, links you give us, the activities you want and who you'd like to meet. We keep these together as your applicant profile, use it to choose a mix of people for the community and its events, and write to you about your application.
+
+Legitimate interests: putting together a community with a blend of disciplines and experience. You can object at any time.
+
+Email updates
+
+Your email address and city, so we can send news about Kyne events. We also record when you signed up and which version of this policy you saw.
+
+Consent. You can withdraw it by unsubscribing.
+
+What you do with our updates
+
+Updates are sent through Kit, which records whether each one was opened and which links were clicked, so we know if they are being read. Emails about your application come from our own address and aren't tracked. The one exception is the email asking you to confirm your address, which Kit sends.
+
+Consent, given when you sign up for updates.
+
+Messages you send us
+
+Whatever you put in an email to us, so we can answer it.
+
+Legitimate interests: replying to people who write to us.
+
+Visits to this website
+
+GitHub, which hosts the site, logs visitors' IP addresses for security. We don't see those logs.
+
+Legitimate interests: keeping the site secure.
+
+You don't have to give us any of this. If you leave out a required answer, we can't consider an application, because we'd have nothing to choose from.
+
+Please don't send sensitive information, such as details about your health, religion, ethnicity or politics. We don't need it, and if you include it we'll delete it.
+
+We may open links you put in your application, such as your LinkedIn or GitHub page. We don't buy information about you or collect it from anywhere else.
+
+#### How we choose people
+
+A person reads each application and decides. We look at your field, your experience, what you have worked on and where you are, because we want a blend of all of them. No decision is made by software alone.
+
+We don't ask about characteristics such as sex, ethnicity, religion, disability or sexual orientation, and they play no part in the choice.
+
+If you think we got it wrong, email us and we'll look at it again.
+
+#### Who handles it for us
+
+We use a few companies to run the community, and they only handle your information to provide that service:
+
+- Kit (kit.com) stores applications and sign-ups and sends our emails. It works on our instructions under its data processing addendum .
+
+- GitHub hosts this website. Its privacy statement covers the visitor logs it keeps.
+
+- Our email host stores the messages you send us.
+
+- Venues , if one needs a guest list, get the names of the people coming to that event.
+
+We may also have to share information if the law requires it. If someone else ever takes over running Kyne, we'll tell you before your information moves to them.
+
+#### Where it is kept
+
+Kit and GitHub are based in the United States, so your information is stored there. Kit takes part in the EU-U.S. Data Privacy Framework and its UK Extension, which the UK and the EU accept as protecting personal information sent to the companies in it. Kit's data processing addendum also includes the EU's standard contractual clauses and the UK addendum to them. Email us if you'd like a copy of those terms.
+
+#### How long we keep it
+
+What
+
+How long
+
+Applications
+
+Up to 24 months after you apply. If you join, for as long as you take part and up to 24 months after.
+
+Email updates
+
+Until you unsubscribe. We then keep your address on a do-not-email list, so we don't write to you by mistake.
+
+Messages
+
+Up to 24 months after the last message.
+
+We delete it sooner if you ask, unless the law says we have to keep something.
+
+#### Keeping it safe
+
+Forms on this site send your answers to Kit over an encrypted connection, and nothing is stored on the website itself. Only the people who run Kyne can open our Kit account. If something goes wrong and it puts you at risk, we'll tell you and the regulator as the law requires.
+
+#### Your rights
+
+You can ask us for a copy of your information, or to correct it, delete it, limit how we use it, or move it to someone else. You can object to how we use it, and withdraw consent whenever you like. None of this costs anything.
+
+Your data rights explains how to ask, how long it takes and how to complain.
+
+#### If you are in the EU or EEA
+
+You have the rights above under the EU General Data Protection Regulation (GDPR). You can also complain to the data protection authority where you live or work. The European Data Protection Board keeps a list of them .
+
+#### If you are in the United States
+
+Privacy laws differ from state to state. We give everyone in the United States the same rights: to know what we hold, to get a copy, to correct it, to delete it, and to be treated no differently for asking.
+
+In the terms California law uses, we collect identifiers (your name, email and links), your rough location, professional information, education information, and how you interact with our emails. It comes from you, and we use it for the purposes in the table above.
+
+We don't sell personal information or share it for targeted advertising, and haven't done so in the past. We don't track you across other websites, so the site behaves the same way if your browser sends a Do Not Track or Global Privacy Control signal. No one else tracks you across websites through ours.
+
+Every update we email has an unsubscribe link, and we act on it within 10 business days at the latest.
+
+#### Children
+
+Kyne is for adults. You need to be 18 or over to apply or sign up, and we don't knowingly collect information from anyone younger. If you think a child has sent us their details, tell us and we'll delete them.
+
+#### Changes to this policy
+
+If we change this policy, we'll put the new version here with a new date. If the change affects how we use information we already have, we'll email you before it takes effect. That includes anything new we need to collect once events open for booking.
+
+---
+
+## Page: Cookie policy (`cookies.html`)
+
+Browser title: Cookie policy: Kyne Robotics  
+Meta description: This website sets no cookies. What that means, and the two places where another company's cookies or tracking can come in.
+
+### Cookie policy
+
+This website sets no cookies, which is why you don't see a banner asking about them.
+
+- On this website
+
+- When you send a form
+
+- In our emails
+
+- Links to other websites
+
+- If this changes
+
+In effect from 25 December 2026.
+
+#### On this website
+
+We don't set cookies or use your browser's storage. There are no analytics, no advertising tags and no social media buttons. Fonts, pictures and videos all come from this website, so opening a page doesn't tell another company you were here, apart from GitHub, which hosts the site and logs visitors' IP addresses for security.
+
+#### When you send a form
+
+The application and updates forms send your answers to Kit, our email provider. We send them without cookies.
+
+Now and then Kit wants to check that you're not a bot, and opens a page on its own website, kit.com. That page can set Kit's cookies, or those of the company providing the check. Kit's privacy policy covers them.
+
+#### In our emails
+
+Our updates are sent through Kit. They contain a small image and links that record whether the email was opened and what was clicked, and you agree to this when you sign up for them. To stop it, unsubscribe, or turn off images in your email app. Emails about your application come from our own address and don't have this.
+
+#### Links to other websites
+
+Some pages link to other websites, such as GitHub. They set their own cookies when you visit them.
+
+#### If this changes
+
+If we ever want to use cookies that aren't strictly needed to run the site, we'll ask you first and update this page. Questions are welcome at hello@kynerobotics.com .
+
+---
+
+## Page: Your data rights (`your-data.html`)
+
+Browser title: Your data rights: Kyne Robotics  
+Meta description: How to see, correct or delete the information Kyne Robotics holds about you, how long it takes, and how to complain.
+
+### Your data rights
+
+How to see, correct or delete what we hold about you, and what to do if you're not happy with the answer.
+
+- How to ask
+
+- What you can ask for
+
+- How long it takes
+
+- How to complain
+
+In effect from 25 December 2026.
+
+#### How to ask
+
+Email hello@kynerobotics.com from the address you applied or signed up with, and tell us what you want. You don't need to use any special words, and you don't have to give a reason.
+
+If you write from a different address, we may ask a question or two to check it's you. Someone else can ask on your behalf if you confirm that you've given them permission.
+
+#### What you can ask for
+
+You can
+
+What it means
+
+Get a copy
+
+We send you the information we hold about you, and tell you how we use it.
+
+Correct it
+
+We fix anything wrong or out of date. You can also apply again, which updates your profile.
+
+Delete it
+
+We remove your application or your sign-up. We may keep your email address on a do-not-email list.
+
+Object, or limit how we use it
+
+You can object to us using your application to choose people. If we stop, we can't consider it any further.
+
+Withdraw consent
+
+Unsubscribe with the link in any update, or email us. It doesn't affect emails already sent.
+
+Move it
+
+We send your information in a file that another service can read.
+
+Have a decision looked at again
+
+People make our decisions, and you can ask us to look at yours again.
+
+#### How long it takes
+
+We aim to answer within one month, which is the limit in the UK and the EU. If a request is complicated, the law allows up to two more months, and we'd tell you why within the first one. For people in the United States, we answer within 45 days. It's free, wherever you are.
+
+#### How to complain
+
+If you think we've handled your information badly, email hello@kynerobotics.com with “Data complaint” in the subject line. We'll confirm we have it within 30 days, look into it without delay, keep you up to date and tell you the outcome.
+
+You can go to a regulator at any point, though they often ask you to try us first:
+
+- United Kingdom: the Information Commissioner's Office (ICO), at ico.org.uk/make-a-complaint or on 0303 123 1113.
+
+- EU and EEA: the data protection authority where you live or work. The European Data Protection Board has a list .
+
+- United States: your state's attorney general. If we turn down a request, you can also reply and ask us to reconsider, and we'll answer in writing within 45 days.
+
+---
+
+## Page: Terms of use (`terms.html`)
+
+Browser title: Terms of use: Kyne Robotics  
+Meta description: The terms for using the Kyne Robotics website and applying to join the community.
+
+### Terms of use
+
+The terms for using this website and applying to join.
+
+- About these terms
+
+- Applying to join
+
+- Events
+
+- Using the website
+
+- What belongs to whom
+
+- Links
+
+- Our responsibility to you
+
+- Which law applies
+
+- Changes
+
+In effect from 25 December 2026.
+
+#### About these terms
+
+This website is run by Kyne Robotics, London, United Kingdom. By using it you agree to these terms. If you have a question about them, email hello@kynerobotics.com .
+
+#### Applying to join
+
+- You need to be 18 or over.
+
+- Tell us the truth about yourself, and only send information that is yours to share.
+
+- Entry is selective, so applying doesn't guarantee a place. We may choose people in stages, or change how we choose.
+
+- Applying is free and commits you to nothing. You can withdraw at any time.
+
+How we use what you send is in our privacy policy .
+
+#### Events
+
+The plans on this website, including activities, cities and dates, may change. Each event will have its own details and any terms for taking part, and we'll show you those before you book.
+
+#### Using the website
+
+Please don't try to break the site, get into parts of it that aren't public, or send forms with software or with someone else's details.
+
+#### What belongs to whom
+
+The Kyne name, logo, stickers, drawings and text belong to Kyne Robotics. You're welcome to link to any page and quote short parts of it. Ask us before you use anything else. Some project media includes third-party assets, which keep the licences listed on each case study.
+
+#### Links
+
+We link to other websites that we don't control, and we're not responsible for what's on them.
+
+#### Our responsibility to you
+
+We try to keep this website accurate and working, but we can't promise it always will be. The project pages describe simulation work and aren't engineering advice.
+
+As far as the law allows, we're not responsible for losses that come from relying on this website. Nothing in these terms limits our responsibility for death or injury caused by our negligence, for fraud, or for anything else the law doesn't let us limit.
+
+#### Which law applies
+
+The law of England and Wales applies to these terms, and its courts can deal with any dispute. If you live somewhere else, you keep any consumer rights your local law gives you, including the right to use your local courts.
+
+#### Changes
+
+If we change these terms, the new version will be here with a new date.
 
 ---
 
@@ -969,15 +1399,13 @@ Ask how it was built, including the parts that are not finished. And if you work
 Browser title: Page not found: Kyne Robotics  
 Meta description: 
 
-*404*
-
 ### This page is out of bounds
 
 The page you asked for is not here. It may have moved when the site changed.
 
 [Go to the home page]
 
-[Join the waitlist]
+[Apply to join]
 
 ---
 
@@ -990,6 +1418,8 @@ A community for people who build robots.
 - Why Kyne exists
 
 - Who it's for
+
+- How entry works
 
 - Who runs it
 
@@ -1005,7 +1435,9 @@ A community for people who build robots.
 
 #### Join
 
-- Join the waitlist
+- Apply to join
+
+- Get updates
 
 - Questions
 
@@ -1021,4 +1453,4 @@ A community for people who build robots.
 
 - GitHub
 
-Copyright © 2026 Kyne Robotics. London, United Kingdom. Project media shows simulation renders. Third-party assets keep their own licences, listed on each case study.
+Copyright © 2026 Kyne Robotics. London, United Kingdom. Privacy Cookies Your data rights Terms Project media shows simulation renders. Third-party assets keep their own licences, listed on each case study.
