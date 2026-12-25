@@ -1051,7 +1051,7 @@ What we collect when you apply or sign up, why we need it, and how to get it bac
 
 - Changes to this policy
 
-In effect from 25 December 2026.
+In effect from 1 January 2027.
 
 #### Who we are
 
@@ -1084,6 +1084,24 @@ Your application
 Your name, email and location, what you do or study and where, your areas and experience, past projects, links you give us, the activities you want and who you'd like to meet. We keep these together as your applicant profile, use it to choose a mix of people for the community and its events, and write to you about your application.
 
 Legitimate interests: putting together a community with a blend of disciplines and experience. You can object at any time.
+
+Your Kyne card
+
+If you join, we make you a membership card for Apple Wallet or Google Wallet. It shows your name, your city, the month you joined and a member number, and we use it to recognise you at events. The QR code on it holds your member number and nothing else. The card is optional, and you can give your name at the door instead.
+
+Legitimate interests: knowing who our members are when they arrive. You can object at any time.
+
+Events you book and come to
+
+Your name and email, the events you book and your answers to any booking questions, so we can run the event. When you arrive we scan your card or ticket, or tick off your name, which records that you came and when. We use this to see which events people come to and to plan the next ones.
+
+Legitimate interests: running events and planning them. You can object at any time.
+
+What you do with event emails
+
+Emails about events come from Luma, which records whether each one was opened and whether a link in it was clicked. We'll ask if you're happy with this before we add you to Luma. If you'd rather not, we'll arrange your place by email from our own address.
+
+Consent. You can withdraw it by emailing us.
 
 Email updates
 
@@ -1129,6 +1147,12 @@ We use a few companies to run the community, and they only handle your informati
 
 - Kit (kit.com) stores applications and sign-ups and sends our emails. It works on our instructions under its data processing addendum .
 
+- Luma (luma.com) runs our event pages, bookings and member list, and sends the emails about events. It works on our instructions under its data processing addendum . It also looks after some things for itself, such as your own Luma account, under its privacy policy .
+
+- Passcreator (Passcreator GmbH, Munich) makes the Kyne cards and stores the record of each scan. It works on our instructions under its data processing agreement .
+
+- Apple and Google run the wallet apps. If you add your card to one, they handle it under their own privacy policies, and Google keeps a copy in your Google account.
+
 - GitHub hosts this website. Its privacy statement covers the visitor logs it keeps.
 
 - Our email host stores the messages you send us.
@@ -1139,7 +1163,7 @@ We may also have to share information if the law requires it. If someone else ev
 
 #### Where it is kept
 
-Kit and GitHub are based in the United States, so your information is stored there. Kit takes part in the EU-U.S. Data Privacy Framework and its UK Extension, which the UK and the EU accept as protecting personal information sent to the companies in it. Kit's data processing addendum also includes the EU's standard contractual clauses and the UK addendum to them. Email us if you'd like a copy of those terms.
+Kit, Luma and GitHub are based in the United States, so your information is stored there. Kit takes part in the EU-U.S. Data Privacy Framework and its UK Extension, which the UK and the EU accept as protecting personal information sent to the companies in it. The data processing addendums from Kit and Luma also include the EU's standard contractual clauses and the UK addendum to them. Passcreator is based in Germany and stores card details in the EU, which the UK accepts as protecting personal information. Email us if you'd like a copy of those terms.
 
 #### How long we keep it
 
@@ -1150,6 +1174,14 @@ How long
 Applications
 
 Up to 24 months after you apply. If you join, for as long as you take part and up to 24 months after.
+
+Your Kyne card
+
+For as long as you take part. When you leave, we cancel the card and delete its details.
+
+Bookings and attendance
+
+Up to 24 months after the event.
 
 Email updates
 
@@ -1163,7 +1195,7 @@ We delete it sooner if you ask, unless the law says we have to keep something.
 
 #### Keeping it safe
 
-Forms on this site send your answers to Kit over an encrypted connection, and nothing is stored on the website itself. Only the people who run Kyne can open our Kit account. If something goes wrong and it puts you at risk, we'll tell you and the regulator as the law requires.
+Forms on this site send your answers to Kit over an encrypted connection, and nothing is stored on the website itself. Only the people who run Kyne can open our Kit, Luma and Passcreator accounts. Someone helping at the door sees your card details when they scan it, and may have the list of people coming to that event. If something goes wrong and it puts you at risk, we'll tell you and the regulator as the law requires.
 
 #### Your rights
 
@@ -1179,7 +1211,7 @@ You have the rights above under the EU General Data Protection Regulation (GDPR)
 
 Privacy laws differ from state to state. We give everyone in the United States the same rights: to know what we hold, to get a copy, to correct it, to delete it, and to be treated no differently for asking.
 
-In the terms California law uses, we collect identifiers (your name, email and links), your rough location, professional information, education information, and how you interact with our emails. It comes from you, and we use it for the purposes in the table above.
+In the terms California law uses, we collect identifiers (your name, email and links), your rough location, professional information, education information, the events you book and come to, and how you interact with our emails. It comes from you, and we use it for the purposes in the table above.
 
 We don't sell personal information or share it for targeted advertising, and haven't done so in the past. We don't track you across other websites, so the site behaves the same way if your browser sends a Do Not Track or Global Privacy Control signal. No one else tracks you across websites through ours.
 
@@ -1191,7 +1223,7 @@ Kyne is for adults. You need to be 18 or over to apply or sign up, and we don't 
 
 #### Changes to this policy
 
-If we change this policy, we'll put the new version here with a new date. If the change affects how we use information we already have, we'll email you before it takes effect. That includes anything new we need to collect once events open for booking.
+If we change this policy, we'll put the new version here with a new date. If the change affects how we use information we already have, we'll email you before it takes effect.
 
 ---
 
@@ -1214,7 +1246,7 @@ This website sets no cookies, which is why you don't see a banner asking about t
 
 - If this changes
 
-In effect from 25 December 2026.
+In effect from 1 January 2027.
 
 #### On this website
 
@@ -1228,11 +1260,11 @@ Now and then Kit wants to check that you're not a bot, and opens a page on its o
 
 #### In our emails
 
-Our updates are sent through Kit. They contain a small image and links that record whether the email was opened and what was clicked, and you agree to this when you sign up for them. To stop it, unsubscribe, or turn off images in your email app. Emails about your application come from our own address and don't have this.
+Our updates are sent through Kit. They contain a small image and links that record whether the email was opened and what was clicked, and you agree to this when you sign up for them. To stop it, unsubscribe, or turn off images in your email app. Emails about your application come from our own address and don't have this. Emails about events come from Luma, which records opens and clicks in the same way, and we ask you about that before we add you to it.
 
 #### Links to other websites
 
-Some pages link to other websites, such as GitHub. They set their own cookies when you visit them.
+Some pages link to other websites, such as GitHub, and our event pages are on Luma. They set their own cookies when you visit them.
 
 #### If this changes
 
@@ -1257,7 +1289,7 @@ How to see, correct or delete what we hold about you, and what to do if you're n
 
 - How to complain
 
-In effect from 25 December 2026.
+In effect from 1 January 2027.
 
 #### How to ask
 
@@ -1281,7 +1313,7 @@ We fix anything wrong or out of date. You can also apply again, which updates yo
 
 Delete it
 
-We remove your application or your sign-up. We may keep your email address on a do-not-email list.
+We remove your application or your sign-up, along with your card and your event records if you have them. We may keep your email address on a do-not-email list.
 
 Object, or limit how we use it
 
