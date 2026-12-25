@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = [
     ("index.html", "Home"),
-    ("club.html", "The club"),
+    ("community.html", "Community"),
     ("activities.html", "What we do"),
     ("join.html", "Join the waitlist"),
     ("contact.html", "Contact"),

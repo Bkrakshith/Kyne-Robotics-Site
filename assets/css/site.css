@@ -663,7 +663,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
   .hero::after { background: linear-gradient(0deg, rgba(7, 8, 13, .9) 0%, rgba(7, 8, 13, .66) 55%, rgba(7, 8, 13, .4) 100%); }
 }
 
-/* ---------- Club ---------- */
+/* ---------- Community ---------- */
 
 /* Heroes drawn as line art: keep the drawing (right of centre) in view on narrow screens */
 .hero--art .hero__media img { object-position: 70% 50%; }

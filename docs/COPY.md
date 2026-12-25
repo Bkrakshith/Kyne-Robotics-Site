@@ -7,12 +7,12 @@ Shared navigation and footer text is listed once at the end.
 
 ## Page: Home (`index.html`)
 
-Browser title: Kyne Robotics: a members club for people who build robots  
-Meta description: Kyne Robotics is a members club for robotics founders, engineers, students and enthusiasts in London and Manchester, from 2027. Badminton, padel, a running club and private cinema screenings. Join the waitlist.
+Browser title: Kyne Robotics: a community for people who build robots  
+Meta description: Kyne Robotics runs community events for robotics founders, engineers, students and enthusiasts in London and Manchester, from 2027. Badminton, padel, a running club and private cinema screenings. Join the waitlist.
 
-*OPENING IN LONDON AND MANCHESTER IN 2027*
+*STARTING IN LONDON AND MANCHESTER IN 2027*
 
-### A members club for people who build robots
+### A community for people who build robots
 
 Kyne Robotics brings robotics founders, engineers, students and enthusiasts together over badminton, padel, group runs and private film screenings. The waitlist is open now.
 
@@ -20,13 +20,13 @@ Kyne Robotics brings robotics founders, engineers, students and enthusiasts toge
 
 [What we do]
 
-*WHAT MEMBERS DO TOGETHER*
+*WHAT WE DO TOGETHER*
 
 Badminton doubles Padel in fours Running club Private screenings London 2027 Manchester 2027
 
 #### Robotics people mostly meet at conferences, with a lanyard on and a talk to sit through
 
-Kyne is a members club built around doing something together. You end up playing doubles with a founder you would never have cold-emailed, or running beside a student who is building their first robot arm, and the conversation turns to the work on its own.
+Kyne runs community events built around doing something together. You end up playing doubles with a founder you would never have cold-emailed, or running beside a student who is building their first robot arm, and the conversation turns to the work on its own.
 
 *WHAT WE DO*
 
@@ -44,7 +44,7 @@ Group runs at a pace you can hold a conversation at
 
 Private screenings 04
 
-A cinema screen booked for members, with time to talk before and after
+A cinema screen booked for the community, with time to talk before and after
 
 *WHO IT'S FOR*
 
@@ -78,13 +78,13 @@ You don't work in robotics, but you follow it closely or build things at home. Y
 
 #### Starting in two cities
 
-We open in London and Manchester in 2027. Venues and dates go to the waitlist first. If you would like Kyne somewhere else, tell us when you join.
+The first events are in London and Manchester in 2027. Venues and dates go to the waitlist first. If you would like Kyne somewhere else, tell us when you join.
 
-Opening 2027 Venues to be announced
+From 2027 Venues to be announced
 
 ##### London
 
-Opening 2027 Venues to be announced
+From 2027 Venues to be announced
 
 ##### Manchester
 
@@ -92,7 +92,7 @@ Opening 2027 Venues to be announced
 
 #### From the waitlist to your first game
 
-There is nothing to pay to join the waitlist. We'll explain how membership works before the club opens.
+There is nothing to pay to join the waitlist. We'll email you when the first events have dates.
 
 01
 
@@ -104,34 +104,34 @@ Tell us your name, your city and what you do in robotics. It takes a minute.
 
 **Hear first**
 
-We email the waitlist with venues, dates and how membership works before the club opens.
+When the first events have dates, we email the waitlist with the venues and times.
 
 03
 
 **Come along**
 
-Pick the sessions you like. You don't need to be good at any of them, and you don't need to bring anyone.
+Pick the events you like. You don't need to be good at any of them, and you don't need to bring anyone.
 
 #### Join the waitlist
 
-Free to join. We'll email you when sessions start in your city.
+Free to join. We'll email you when events start in your city.
 
 [Join the waitlist]
 
-We'll only email you about the club, and you can unsubscribe from any email. Want to tell us more? Use the full waitlist form .
+We'll only email you about Kyne events, and you can unsubscribe from any email. Want to tell us more? Use the full waitlist form .
 
 ---
 
-## Page: The club (`club.html`)
+## Page: Community (`community.html`)
 
-Browser title: The club: Kyne Robotics  
-Meta description: Kyne Robotics is a members club for people in robotics, built around badminton, padel, a running club and private cinema screenings. London and Manchester, from 2027.
+Browser title: Community: Kyne Robotics  
+Meta description: Kyne Robotics runs community events for people in robotics: badminton, padel, a running club and private cinema screenings. London and Manchester, from 2027.
 
-*THE CLUB*
+*COMMUNITY*
 
-### A club for people in robotics, built around sport and film
+### A community for people in robotics, built around sport and film
 
-Kyne Robotics started as a robotics company. From 2027 it is also a members club, so the people building robots in London and Manchester have somewhere to meet outside a conference hall.
+Kyne Robotics started as a robotics company. From 2027 it also runs community events, so the people building robots in London and Manchester have somewhere to meet outside a conference hall.
 
 *WHY KYNE EXISTS*
 
@@ -141,7 +141,7 @@ The people building robots in the UK are spread thin, across start-ups and unive
 
 Sport and film are easy things to do with people you don't know yet. Kyne puts robotics people on the same court and in the same cinema, and the conversation turns to robots without anyone having to plan it.
 
-Membership is open to founders, engineers, researchers, students and anyone else who cares about the field. We start in London and Manchester in 2027.
+The events are open to founders, engineers, researchers, students and anyone else who cares about the field. We start in London and Manchester in 2027.
 
 *HOW WE WANT IT TO FEEL*
 
@@ -151,13 +151,13 @@ Membership is open to founders, engineers, researchers, students and anyone else
 
 ##### All levels
 
-Every session works for beginners and regulars alike. Nobody is there to win.
+Every event works for beginners and regulars alike. Nobody is there to win.
 
 *02*
 
 ##### Mixed company
 
-A founder raising a first round can end up on court with a student finishing a robotics degree. That is the point of the club.
+A founder raising a first round can end up on court with a student finishing a robotics degree. That is the point of Kyne.
 
 *03*
 
@@ -167,7 +167,7 @@ Talk about your work as much as you like, and leave the deck at home.
 
 *LONDON AND MANCHESTER*
 
-##### Opening 2027
+##### Starting 2027
 
 Venues and dates go to the waitlist first.
 
@@ -175,7 +175,7 @@ Venues and dates go to the waitlist first.
 
 #### You don't need a robotics job to join
 
-You need to care about the field and want to meet the people in it. The club is for:
+You need to care about the field and want to meet the people in it. The events are for:
 
 - Founders of robotics companies, and people about to start one
 
@@ -205,13 +205,13 @@ He built the AgiBot G2 pack-off cell and WardZero, and hosts the Unfiltered Robo
 
 #### The robotics work behind Kyne
 
-Before the club, Kyne Robotics built three simulation projects with AgiBot and Unitree humanoids: a perfume warehouse and boutique, a packing cell at the end of a factory line and a UK hospital. The case studies are still online, with what was tested and what was not.
+Before the community events, Kyne Robotics built three simulation projects with AgiBot and Unitree humanoids: a perfume warehouse and boutique, a packing cell at the end of a factory line and a UK hospital. The case studies are still online, with what was tested and what was not.
 
 [See the projects]
 
 #### Join the waitlist
 
-Free to join. We'll email you before the club opens in your city.
+Free to join. We'll email you when events start in your city.
 
 [Join the waitlist]
 
@@ -234,7 +234,7 @@ Each one is an easy way to spend a couple of hours with people who build robots.
 
 Doubles on indoor courts. We rotate partners between games, so by the end of a session you have played with, and against, most of the people there.
 
-- All levels, from first-timers to club players
+- All levels, from first-timers to regular players
 
 - Partners rotated between games
 
@@ -262,9 +262,9 @@ Group runs at a conversational pace, on routes in London and Manchester. Nobody 
 
 #### Private screenings
 
-We book a private cinema screen for members. Some films are about robots and the people who build them, and plenty are about neither. There is time to talk before the film and after it.
+We book a private cinema screen for the community. Some films are about robots and the people who build them, and plenty are about neither. There is time to talk before the film and after it.
 
-- A screen booked for members only
+- A private screen, booked for Kyne
 
 - Time to talk before and after
 
@@ -279,13 +279,13 @@ Venues and dates go to the waitlist first. Tell us which activities you want whe
 ## Page: Join the waitlist (`join.html`)
 
 Browser title: Join the waitlist: Kyne Robotics  
-Meta description: Join the waitlist for Kyne Robotics, a members club for people in robotics in London and Manchester, opening in 2027.
+Meta description: Join the waitlist for Kyne Robotics community events for people in robotics, in London and Manchester from 2027.
 
 *LONDON AND MANCHESTER, 2027*
 
 ### Join the waitlist
 
-Kyne opens in London and Manchester in 2027. Join now and we'll email you before sessions start in your city.
+Kyne's first events are in London and Manchester in 2027. Join now and we'll email you when they start in your city.
 
 *YOUR DETAILS*
 
@@ -315,7 +315,7 @@ Field: Which activities interest you?
 
 *PRIVATE SCREENINGS*
 
-We'll only email you about the club, and you can unsubscribe from any email. Your details are stored with Kit, the email service we use.
+We'll only email you about Kyne events, and you can unsubscribe from any email. Your details are stored with Kit, the email service we use.
 
 [Join the waitlist]
 
@@ -323,15 +323,15 @@ We'll only email you about the club, and you can unsubscribe from any email. You
 
 - You may get an email asking you to confirm. Confirm it, or we can't send you anything.
 
-- Before the club opens, we email the waitlist with venues, dates and how membership works.
+- When the first events have dates, we email the waitlist with the venues and times.
 
-- You choose the sessions you want in your city.
+- You choose the events you want to come to.
 
 *QUESTIONS*
 
 hello@kynerobotics.com
 
-Based in London. The club opens in London and Manchester in 2027.
+Based in London. The first events are in London and Manchester in 2027.
 
 *QUESTIONS*
 
@@ -339,11 +339,11 @@ Based in London. The club opens in London and Manchester in 2027.
 
 **Q:** Does it cost anything?
 
-Joining the waitlist is free. We'll explain how membership works, including any fees, before the club opens.
+Joining the waitlist is free. If an event has a cost, such as a court booking, we'll say so when we announce it.
 
 **Q:** Do I need to work in robotics?
 
-No. The club is built around people who do, but if you follow the field closely or build things at home, you are welcome.
+No. The events are built around people who do, but if you follow the field closely or build things at home, you are welcome.
 
 **Q:** Do I need to be good at sport?
 
@@ -359,20 +359,20 @@ Join anyway and choose Somewhere else. It helps us decide where to go next.
 
 **Q:** Can my company or venue get involved?
 
-Yes. If you run a venue or your company wants to support the club, get in touch .
+Yes. If you run a venue or your company wants to support the events, get in touch .
 
 ---
 
 ## Page: Contact (`contact.html`)
 
 Browser title: Contact: Kyne Robotics  
-Meta description: Get in touch with Kyne Robotics about venues, partnerships, press or the members club.
+Meta description: Get in touch with Kyne Robotics about venues, partnerships, press or the community events.
 
 *CONTACT*
 
 ### Get in touch
 
-For venues, partnerships, press or a question about the club. If you want to join, the waitlist is the quickest way in.
+For venues, partnerships, press or a question about the events. If you want to join, the waitlist is the quickest way in.
 
 *MESSAGE*
 
@@ -394,7 +394,7 @@ We use your details only to reply to your message.
 
 hello@kynerobotics.com
 
-Based in London. The club opens in London and Manchester in 2027.
+Based in London. The first events are in London and Manchester in 2027.
 
 *WANT TO JOIN?*
 
@@ -413,7 +413,7 @@ Meta description: Two Kyne Robotics projects: an AgiBot G2 pack-off cell for an 
 
 ### Three sites, one way of working
 
-Before the club, Kyne Robotics built these three projects: a perfume warehouse and boutique, a packing line in a factory and a hospital, with wheeled humanoids in two and a bipedal humanoid in the third. All are at the simulation stage, and each case study says exactly what has and has not been tested.
+Before the community events, Kyne Robotics built these three projects: a perfume warehouse and boutique, a packing line in a factory and a hospital, with wheeled humanoids in two and a bipedal humanoid in the third. All are at the simulation stage, and each case study says exactly what has and has not been tested.
 
 *RETAIL AND LOGISTICS*
 
@@ -485,9 +485,9 @@ Every figure has a method behind it, and every page has a status section that li
 
 #### Meet the people building robots
 
-Kyne Robotics is starting a members club for robotics founders, engineers, students and enthusiasts, in London and Manchester from 2027.
+Kyne Robotics is starting community events for robotics founders, engineers, students and enthusiasts, in London and Manchester from 2027.
 
-[About the club]
+[About the community]
 
 #### Want to see a project in more detail?
 
@@ -640,7 +640,7 @@ The Fragrance Castle name and logo belong to Fragrance Castle. The renders use t
 
 #### Questions about this project?
 
-Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
+Ask how it was built, including the parts that are not finished. And if you work in robotics, Kyne's community events start in London and Manchester in 2027.
 
 [Get in touch]
 
@@ -765,7 +765,7 @@ Code: agibot-g2-humanoid-packoff-cell , Apache-2.0, for non-commercial use. The 
 
 #### Questions about this project?
 
-Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
+Ask how it was built, including the parts that are not finished. And if you work in robotics, Kyne's community events start in London and Manchester in 2027.
 
 [Get in touch]
 
@@ -956,7 +956,7 @@ Code: hospital-sim and its component repositories, Apache-2.0. The renders show 
 
 #### Questions about this project?
 
-Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
+Ask how it was built, including the parts that are not finished. And if you work in robotics, Kyne's community events start in London and Manchester in 2027.
 
 [Get in touch]
 
@@ -983,9 +983,9 @@ The page you asked for is not here. It may have moved when the site changed.
 
 ## Shared footer
 
-A members club for people who build robots.
+A community for people who build robots.
 
-#### The club
+#### Community
 
 - Why Kyne exists
 

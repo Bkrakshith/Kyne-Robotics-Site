@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the club line art in assets/img/club/ as SVG.
+"""Write the line art in assets/img/community/ as SVG.
 
 Every drawing shares one style: thin periwinkle lines and dots on the night background,
 over a faint dot grid. Court sizes are to scale (badminton 13.40 x 6.10 m, padel 20 x 10 m).
@@ -11,7 +11,7 @@ import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "assets" / "img" / "club"
+OUT = ROOT / "assets" / "img" / "community"
 
 NIGHT = "#07080d"
 LINE = "#9aa0ff"
@@ -177,7 +177,7 @@ def cinema(cx, top, screen_w, rows, seat_gap, row_gap, highlight, seed=7):
 # ---------- Network ----------
 
 def network(x0, y0, x1, y1, n, accents, seed=11, reach=230):
-    """People as rings, joined to their near neighbours: the club as a network."""
+    """People as rings, joined to their near neighbours: the community as a network."""
     rnd = random.Random(seed)
     nodes = []
     while len(nodes) < n:
@@ -248,7 +248,7 @@ def main():
     files = {
         # Heroes, 1600 x 1000. The drawing sits right of centre, clear of the headline.
         "hero-home.svg": court_scene(1600, 1000, 1170, 440, 56, -16, motion=True),
-        "hero-club.svg": cinema_scene(1600, 1000, 1200, 230, 500, 7, {(2, 6), (3, 9), (5, 4), (5, 5)}),
+        "hero-community.svg": cinema_scene(1600, 1000, 1200, 230, 500, 7, {(2, 6), (3, 9), (5, 4), (5, 5)}),
         "hero-activities.svg": padel_scene(1600, 1000, 1210, 470, 38, 14),
         "hero-join.svg": route_scene(1600, 1000,
                                      [(x + 80, 300 + (y - 215) * .72) for x, y in
@@ -271,7 +271,7 @@ def main():
     }
     for name, text in files.items():
         (OUT / name).write_text(text)
-        print(f"wrote assets/img/club/{name} ({len(text) // 1024} KB)")
+        print(f"wrote assets/img/community/{name} ({len(text) // 1024} KB)")
 
 
 if __name__ == "__main__":

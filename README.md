@@ -2,16 +2,16 @@
 
 The website of Kyne Robotics: [kynerobotics.com](https://kynerobotics.com)
 
-Kyne Robotics is a members club for people who build robots: founders, engineers, researchers, students and
-enthusiasts. Members meet over badminton, padel, a running club and private cinema screenings, in London and
-Manchester from 2027. The site explains the club and runs the waitlist.
+Kyne Robotics runs community events for people who build robots: founders, engineers, researchers, students and
+enthusiasts. They meet over badminton, padel, a running club and private cinema screenings, in London and
+Manchester from 2027. The site explains the events and runs the waitlist.
 
 ## Pages
 
 | Page | File |
 |---|---|
 | Home | `index.html` |
-| The club | `club.html` |
+| Community | `community.html` |
 | What we do | `activities.html` |
 | Join the waitlist | `join.html` |
 | Contact | `contact.html` |
@@ -38,12 +38,12 @@ Then open http://localhost:8000.
 | `partials/` | The shared header and footer |
 | `assets/css/site.css` | All styles |
 | `assets/js/site.js` | Navigation, video playback, the contact form and the waitlist forms |
-| `assets/img/club/` | Line drawings of the courts, the running route, the cinema and the member network |
+| `assets/img/community/` | Line drawings of the courts, the running route, the cinema and a network of people |
 | `assets/media/` | Images and video clips from the robotics projects |
 | `tools/` | Small scripts for maintaining the site |
 
 The header and footer are kept in `partials/` and copied into every page with
-`python3 tools/sync_partials.py`. `tools/build_art.py` redraws the line art in `assets/img/club/`,
+`python3 tools/sync_partials.py`. `tools/build_art.py` redraws the line art in `assets/img/community/`,
 `tools/build_media.sh` rebuilds the web versions of the project media, and `tools/export_copy.py` collects the
 text of every page into `docs/COPY.md`.
 
