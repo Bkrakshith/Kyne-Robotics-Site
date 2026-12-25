@@ -2,24 +2,23 @@
 
 The website of Kyne Robotics: [kynerobotics.com](https://kynerobotics.com)
 
-Kyne Robotics builds software that automates localised humanoid deployment. It adapts off-the-shelf humanoids,
-such as the Unitree G1 and the AgiBot G2, to a specific site and trains them for the job, starting with a
-simulation of the client's facility. Our engineers install and support the robots on site.
+Kyne Robotics is a members club for people who build robots: founders, engineers, researchers, students and
+enthusiasts. Members meet over badminton, padel, a running club and private cinema screenings, in London and
+Manchester from 2027. The site explains the club and runs the waitlist.
 
 ## Pages
 
 | Page | File |
 |---|---|
 | Home | `index.html` |
-| Services | `services.html` |
-| Work with us | `work-with-us.html` |
-| Technology | `technology.html` |
-| Work | `work.html` |
-| Case study: Fragrance Castle | `work-fragrance-castle.html` |
-| Case study: AgiBot G2 pack-off cell | `work-packoff-cell.html` |
-| Case study: WardZero | `work-wardzero.html` |
-| Company | `company.html` |
+| The club | `club.html` |
+| What we do | `activities.html` |
+| Join the waitlist | `join.html` |
 | Contact | `contact.html` |
+| Projects | `work.html` |
+| Project: Fragrance Castle | `work-fragrance-castle.html` |
+| Project: AgiBot G2 pack-off cell | `work-packoff-cell.html` |
+| Project: WardZero | `work-wardzero.html` |
 
 ## Run it locally
 
@@ -38,17 +37,24 @@ Then open http://localhost:8000.
 | `*.html` | One file per page |
 | `partials/` | The shared header and footer |
 | `assets/css/site.css` | All styles |
-| `assets/js/site.js` | Navigation, video playback and the contact form |
-| `assets/media/` | Images and video clips from our projects |
+| `assets/js/site.js` | Navigation, video playback, the contact form and the waitlist forms |
+| `assets/img/club/` | Line drawings of the courts, the running route, the cinema and the member network |
+| `assets/media/` | Images and video clips from the robotics projects |
 | `tools/` | Small scripts for maintaining the site |
 
 The header and footer are kept in `partials/` and copied into every page with
-`python3 tools/sync_partials.py`. `tools/build_media.sh` rebuilds the web versions of the project media, and
-`tools/export_copy.py` collects the text of every page into `docs/COPY.md`.
+`python3 tools/sync_partials.py`. `tools/build_art.py` redraws the line art in `assets/img/club/`,
+`tools/build_media.sh` rebuilds the web versions of the project media, and `tools/export_copy.py` collects the
+text of every page into `docs/COPY.md`.
+
+## Waitlist
+
+The waitlist forms post to a [Kit](https://kit.com) form. The form ID is in the `data-kit-form` attribute of
+each form, and Kit stores each person's city, role and interests in custom fields with those names.
 
 ## Credits
 
-The images and clips are simulation renders from our projects: Fragrance Castle (from the project's film renders),
+The project images and clips are simulation renders: Fragrance Castle (from the project's film renders),
 [AgiBot G2 pack-off cell](https://github.com/Bkrakshith/agibot-g2-humanoid-packoff-cell) and
 [WardZero](https://github.com/Bkrakshith/wardzero). They show third-party assets, which keep their own licences:
 

@@ -7,626 +7,413 @@ Shared navigation and footer text is listed once at the end.
 
 ## Page: Home (`index.html`)
 
-Browser title: Kyne Robotics: humanoid deployment automation  
-Meta description: Kyne Robotics builds software that automates localised humanoid deployment. It adapts Unitree, AgiBot and other off-the-shelf humanoids to your site and trains them for the job, and our engineers install them with you.
+Browser title: Kyne Robotics: a members club for people who build robots  
+Meta description: Kyne Robotics is a members club for robotics founders, engineers, students and enthusiasts in London and Manchester, from 2027. Badminton, padel, a running club and private cinema screenings. Join the waitlist.
 
-*HUMANOID DEPLOYMENT AUTOMATION*
+*OPENING IN LONDON AND MANCHESTER IN 2027*
 
-### Off-the-shelf humanoids, trained for your floor
+### A members club for people who build robots
 
-Unitree, AgiBot and other accessible humanoids are being bought, but out of the box they do very little. Kyne is software that adapts each robot to your site and trains it for the job, and our engineers install it with you.
+Kyne Robotics brings robotics founders, engineers, students and enthusiasts together over badminton, padel, group runs and private film screenings. The waitlist is open now.
 
-[Work with us]
+[Join the waitlist]
 
-[See our work]
+[What we do]
 
-Simulation: Unitree G1 in WardZero, AgiBot G2 in the pack-off cell
+*WHAT MEMBERS DO TOGETHER*
 
-Pause video
+Badminton doubles Padel in fours Running club Private screenings London 2027 Manchester 2027
 
-*PLATFORMS AND TOOLS WE BUILD ON*
+#### Robotics people mostly meet at conferences, with a lanyard on and a talk to sit through
 
-AgiBot G2 Unitree G1 NVIDIA Isaac Sim MuJoCo ROS 2 MoveIt 2 Nav2 Genie Sim PyTorch Foxglove
+Kyne is a members club built around doing something together. You end up playing doubles with a founder you would never have cold-emailed, or running beside a student who is building their first robot arm, and the conversation turns to the work on its own.
 
-#### We make the humanoids you can buy today do useful work in your building
+*WHAT WE DO*
 
-Kyne builds localised humanoid deployment automation: software that takes a robot from a simulated copy of your site to a tested skill on your floor, with our engineers on site for the last step.
+Badminton 01
 
-*SELECTED WORK*
+Doubles, with partners rotated so you meet someone new each game
 
-*RETAIL AND LOGISTICS*
+Padel 02
 
-##### Fragrance Castle: two AgiBot G2s and an AMR run a perfume warehouse, an order packing line and a boutique
+Played in fours on a walled court, and quick to pick up if you have never played
 
-[Read case study]
+Running club 03
 
-*MANUFACTURING*
+Group runs at a pace you can hold a conversation at
 
-##### AgiBot G2 pack-off cell: a wheeled humanoid packing sealed bags into cartons at the end of a line
+Private screenings 04
 
-[Read case study]
+A cinema screen booked for members, with time to talk before and after
 
-*HEALTHCARE*
+*WHO IT'S FOR*
 
-##### WardZero: a simulated UK hospital, with fire doors and bed lifts, where a Unitree G1 trains before it meets patients
-
-[Read case study]
-
-*YOUR SITE*
-
-##### Your use case: work with us to build its simulation assets and test the robot before you buy one
-
-[Work with us]
-
-#### From a simulated copy of your site to a robot on your floor
-
-*OUR APPROACH*
-
-Kyne pipeline
-
-- 01 Site twin
-
-- 02 Demonstrate
-
-- 03 Train
-
-- 04 Validate
-
-- 05 Deploy
-
-Every deployment starts in simulation. Our software builds a model of your site, generates the training data, trains the robot’s skills and tests them against the checks we will use on site. Only then does the robot come through your door.
-
-Our software talks to the robot through the manufacturer's own interface from day one, so the code we test in simulation is the code we install.
-
-[How we work]
-
-*MEASURED IN OUR PROJECTS*
-
-#### We measure what we build and we say where each number came from.
-
-These figures come from our two showcase projects. Both run in simulation today, and each case study explains how the number was measured and what has not been tested yet.
-
-*PILOT DATASET*
-
-**20/20**
-
-generated episodes ended with the bag in the carton. AgiBot G2 pack-off cell
-
-*DRIVE-IN ACCURACY*
-
-**0.57 cm**
-
-final position error after a 2.0 m drive into the cell. AgiBot G2 pack-off cell
-
-*MAP ACCURACY*
-
-**99.6 %**
-
-of mapped wall cells within 0.10 m of the true walls. WardZero
-
-*PARALLEL TRAINING*
-
-**2,048**
-
-simulated robots learning at once on a single RTX 3070. WardZero
-
-[Read the case studies]
-
-#### We pick the robot that fits the task, and we will tell you when the right answer is a conveyor.
-
-*WAYS TO WORK WITH US*
-
-Work with us 01
-
-Simulation assets for your use case
-
-Services 02
-
-Policy training with imitation and reinforcement learning
-
-Services 03
-
-Application software on the manufacturer's own interface
-
-Services 04
-
-On-site integration and commissioning, in person
-
-#### Thinking about humanoids for your site? Start with a simulation of it.
-
-Tell us about the building and the job. We will tell you which robot could do it, what the hard parts are and how to find out for sure.
-
-[Talk to us]
-
-[Work with us]
-
----
-
-## Page: Services (`services.html`)
-
-Browser title: Services: Kyne Robotics  
-Meta description: Deployment software, policy training and on-site integration for off-the-shelf humanoids. Kyne Robotics takes a robot from its crate to a job on your floor.
-
-*SERVICES*
-
-### Everything between the crate and the job
-
-Manufacturers ship capable hardware with a basic controller and an SDK. Getting that robot to pack a carton or cross a hospital ward is separate work. Our deployment software automates most of it, and our engineers do the rest in person.
-
-#### Deployment software, with engineers alongside
-
-The software automates the site model, the training data, the training and the tests for each site. Our team scopes the work, integrates the robot and supports it after go-live. If you already own a robot, we start wherever it is stuck.
-
-> Waist first, then the arm. The G2 packing sequence from its own head camera, AgiBot G2 pack-off cell.
-
-*01 APPLICATION SOFTWARE*
-
-#### Task software that runs on the real robot
-
-We write the logic for the job: where to pick, where to place, what to do with a reject and how to recover from a failed grasp. Every arm move goes through one motion server, which checks the full path against the robot's own body and the fixtures before a joint moves. Navigation runs on mapped zones with speed limits.
-
-We build on the manufacturer's interface, such as the AgiBot GDK on the G2 and the low-level command interface on the Unitree G1. Code tested in simulation runs on the robot without a rewrite.
-
-- Task state machines with tested failure paths
-
-- Motion planning with collision and clearance checks
-
-- Mapping, localisation and navigation
-
-- A safety layer with a control lease, a watchdog, an emergency stop and speed zones
-
-> Before and after training. Left: the policy before training falls after 1.0 s. Right: after 39 million steps it stands for the full 11 s test. WardZero, MuJoCo.
-
-*02 POLICY TRAINING*
-
-#### Policies trained on your task, with gates before they ship
-
-Some skills are easier to learn than to program. We collect demonstrations by teleoperation or with a scripted generator, record synchronised camera, joint and command data, and train imitation policies such as ACT and behaviour cloning.
-
-For locomotion and whole-body control we train with reinforcement learning in MuJoCo MJX, thousands of robots in parallel, then distil a teacher policy into a student that only uses the sensors the real robot has. Each stage has pass gates, and a policy reaches the robot only after it passes in simulation the tests it must pass on site.
-
-- Teleoperation by keyboard, SpaceMouse or webcam
-
-- Episode recording to HDF5 and LeRobot-style datasets
-
-- Imitation learning: ACT and behaviour cloning
-
-- Reinforcement learning with PPO, curricula and teacher-student distillation
-
-> The details that decide a deployment. Ward entrance fire doors in WardZero. On site, we survey every door, lift and threshold the robot has to pass.
-
-*03 ON-SITE INTEGRATION*
-
-#### In person, on your site
-
-A robot is finished when it works in your building with your people. We come to site to survey and map the space, set out the cell and the fixtures, and set speed zones and safety limits with your health and safety team.
-
-We commission the robot against acceptance tests agreed with you before the work starts, train your operators and hand over with the test results. When your products or your layout change, we retrain and recommission.
-
-- Site survey, mapping and cell layout
-
-- Commissioning against agreed acceptance tests
-
-- Operator training and handover
-
-- Retraining for new products and layout changes
-
-> A building as the robot sees it. The fast-physics version of the WardZero hospital, made from the same layout file as the photoreal scene.
-
-*04 SIMULATION ASSETS*
-
-#### Simulation assets for your use case
-
-Work with us to build the simulation assets for your use case: your site, your fixtures and products, and candidate robots running your tasks. You get reach, layout and cycle-time evidence and an architecture for the deployment before you buy hardware.
-
-[Work with us]
-
-*PLATFORMS*
-
-#### We work with robots you can buy
-
-We are not tied to a manufacturer. We choose the platform for the task and the building, and our software and training pipeline move with us from one robot to the next.
-
-*WHEELED HUMANOIDS*
-
-##### Dual arms on a stable base
-
-Two arms, a waist and a wheeled base. Strong at stations, cells and flat floors, where the robot replaces a person standing at a table. Our reference platform is the AgiBot G2.
-
-*BIPEDAL HUMANOIDS*
-
-##### Legs and hands for buildings made for people
-
-Legs for thresholds, ramps and tight rooms, with dexterous hands for doors and handling. Our reference platform is the Unitree G1 with BrainCo Revo2 hands.
-
-*QUADRUPEDS*
-
-##### Four legs for rounds and rough ground
-
-Legged platforms for inspection rounds, carrying and uneven floors. The same simulation, training and safety pipeline applies, with the platform chosen to suit the route.
-
-*HOW A PROJECT RUNS*
-
-#### Five stages, each with something you can check
-
-Every stage ends with evidence: a report, a recorded run or a passed test. You decide at each one whether to carry on.
-
-01
-
-**Scope**
-
-We visit, walk the process with your team and agree the task and the acceptance tests.
-
-02
-
-**Simulate**
-
-We model the site and the robot, then test reach, clearances and cycle time.
-
-03
-
-**Train**
-
-We collect demonstrations, train the policies and gate them against the tests.
-
-04
-
-**Integrate**
-
-We install on site, commission against the acceptance tests and train your operators.
-
-05
-
-**Support**
-
-We watch the numbers, retrain when things change and extend to the next task.
-
-#### Have a robot that is not doing its job yet?
-
-Tell us what it is, where it works and what it should be doing. We will tell you what it needs.
-
-[Talk to us]
-
-[See our work]
-
----
-
-## Page: Work with us (`work-with-us.html`)
-
-Browser title: Work with us: Kyne Robotics  
-Meta description: Work with Kyne Robotics to build the simulation assets for your humanoid use case: a model of your site, your fixtures and products, and the robot doing the job, tested before any hardware arrives.
-
-*WORK WITH US*
-
-### Build your use case in simulation, with us
-
-Bring us a task and a site. We work with your team to build the simulation assets for your use case: a model of your building, your fixtures and products, and the robot doing the job. You see what a humanoid can do on your floor before you buy one.
-
-[Talk to us]
-
-[What you get]
-
-#### The problems that stop a robot deployment are physical and specific
-
-An arm that cannot reach the far side of the table, or a fire door the robot cannot push. Simulation finds these while they are still cheap to fix.
+#### Anyone who builds robots, or wants to
 
 *01*
 
-##### Choose the right robot
+##### Founders
 
-Compare wheeled, bipedal and legged platforms on your tasks instead of their spec sheets.
+Running a robotics company or about to start one. Meet other founders hiring the same engineers and fighting the same supply chains.
 
 *02*
 
-##### Size the cell
+##### Engineers and researchers
 
-Find reach limits, clearances and cycle times before anyone moves a conveyor or orders a fixture.
+Working on anything that ends up in a robot, at a company or in a university lab.
 
 *03*
 
-##### Find the hard parts early
+##### Students
 
-Doors, lifts, shiny floors and people in corridors go into the model, and we test the robot against them.
+Studying robotics or something close to it, or building a robot on the side. Meet the people you might work with one day.
 
 *04*
 
-##### Start training before delivery
+##### Enthusiasts
 
-Task software, demonstration data and policies from the study carry into the pilot, so the robot does not start from zero.
+You don't work in robotics, but you follow it closely or build things at home. You are welcome too.
 
-> A cell plan that came out of simulation. The U cell for the AgiBot G2, with every placement checked against the robot's reach.
+*WHERE*
 
-*WHAT WE BUILD*
+#### Starting in two cities
 
-#### A working model of your site
+We open in London and Manchester in 2027. Venues and dates go to the waitlist first. If you would like Kyne somewhere else, tell us when you join.
 
-We build the model from your drawings, photos and a day on site. One layout file generates the photoreal scene in NVIDIA Isaac Sim, the fast-physics world in MuJoCo and the maps, so all of them agree. A build check stops the model if furniture blocks a door or two objects overlap.
+Opening 2027 Venues to be announced
 
-Then we add your products, your fixtures and the candidate robots, each running the same software it would run on site.
+##### London
 
-> A whole building, not only a cell. The WardZero hospital and surgical wing in Isaac Sim, path traced.
+Opening 2027 Venues to be announced
 
-*WHAT WE TEST*
+##### Manchester
 
-#### Your tasks, with every run recorded
+*HOW IT WORKS*
 
-We run reach studies, cycle-time runs and navigation through your doors and lifts. We inject failures, such as a dropped item, a blocked corridor or a lost signal, and check that the robot recovers or stops safely.
+#### From the waitlist to your first game
 
-Every run is recorded, so each number in the report links back to the run that produced it.
-
-*HOW WE WORK TOGETHER*
-
-#### Five phases from first visit to pilot plan
-
-The scope and timing depend on the site and the tasks. We agree both after the discovery phase, before the modelling starts.
+There is nothing to pay to join the waitlist. We'll explain how membership works before the club opens.
 
 01
 
-**Discovery**
+**Join the waitlist**
 
-We visit, walk the process with your team and agree the tasks, the success measures and the constraints on safety, space and shifts.
+Tell us your name, your city and what you do in robotics. It takes a minute.
 
 02
 
-**Site model**
+**Hear first**
 
-We model the building, the fixtures, your products and the candidate robots.
+We email the waitlist with venues, dates and how membership works before the club opens.
 
 03
 
-**Trials**
+**Come along**
 
-Reach studies, cycle-time runs, navigation, failure cases and recovery, all recorded.
+Pick the sessions you like. You don't need to be good at any of them, and you don't need to bring anyone.
 
-04
+#### Join the waitlist
 
-**Architecture**
+Free to join. We'll email you when sessions start in your city.
 
-Robot choice, cell layout, safety zones, links to your line control and warehouse systems, and the people around the robot.
+[Join the waitlist]
 
-05
-
-**Pilot plan**
-
-A plan for the first robot on your floor, with acceptance tests taken from the simulation.
-
-*WHAT YOU GET*
-
-#### Evidence you can take to a budget meeting
-
-A study ends with a clear recommendation: which robot, in which layout, doing which tasks, with the numbers behind it. Sometimes the recommendation is a different kind of automation, and we say so.
-
-- Simulation assets for your use case: the site, fixtures, products and tasks
-
-- Reach, clearance and cycle-time results for each candidate robot
-
-- A robot shortlist with the reasons for each choice
-
-- Cell layout drawings
-
-- An integration and safety architecture
-
-- Risks that simulation cannot settle, with a plan to test each one on hardware
-
-- A pilot plan with acceptance tests
-
-- Video of the robot doing your task in simulation, for your stakeholders
-
-*WHAT SIMULATION CAN AND CANNOT TELL YOU*
-
-Simulation answers reach, layout, cycle-time and navigation questions well. It is weaker on contact-rich handling of soft goods, such as bags of salad, and on how people behave around a robot in a busy space.
-
-We flag those risks in the report and plan hardware tests for them early, so they do not surprise you in the pilot.
-
-*WHERE WE HAVE DONE THIS*
-
-*MANUFACTURING AND PACKING*
-
-##### An end-of-line pack-off cell for a wheeled humanoid, with the full line around it
-
-[Read case study]
-
-*HEALTHCARE*
-
-##### A hospital built to UK guidance, with fire doors and bed lifts that work in both simulators
-
-[Read case study]
-
-*QUESTIONS*
-
-#### Before you start
-
-**Q:** Do we need to have chosen a robot?
-
-No. Choosing the robot is part of the study. We work with off-the-shelf humanoids from several manufacturers, including Unitree and AgiBot, and compare them on your tasks.
-
-**Q:** What do you need from us?
-
-Floor plans or drawings, photos of the area, samples or specifications of the products the robot will handle, a description of the process and a day on site with the people who run it.
-
-**Q:** Can the study lead straight into a deployment?
-
-Yes. Our deployment software carries the site model, the task software and the training data straight into the pilot, all built on the robot’s real interface from the start.
-
-**Q:** What if the answer is that a humanoid is the wrong choice?
-
-Then the report says so, and says what would work better. A clear no early on is a good outcome for a study.
-
-**Q:** How do you handle our drawings and site data?
-
-We treat them as confidential and agree terms with you before the study starts.
-
-#### Work with us on your use case
-
-Tell us the task and the site. We will tell you which simulation assets to build first and what they will show.
-
-[Talk to us]
-
-[Our technology]
+We'll only email you about the club, and you can unsubscribe from any email. Want to tell us more? Use the full waitlist form .
 
 ---
 
-## Page: Technology (`technology.html`)
+## Page: The club (`club.html`)
 
-Browser title: Technology: Kyne Robotics  
-Meta description: One software stack from simulation to the real robot: the manufacturer's interface everywhere, one safety layer, one model of the site, and a training pipeline from demonstrations to gated policies.
+Browser title: The club: Kyne Robotics  
+Meta description: Kyne Robotics is a members club for people in robotics, built around badminton, padel, a running club and private cinema screenings. London and Manchester, from 2027.
 
-*TECHNOLOGY*
+*THE CLUB*
 
-### One stack from simulation to the real robot
+### A club for people in robotics, built around sport and film
 
-Our deployment software runs the same automated pipeline for every site. The robot interface, the safety layer and the model of the site are shared between simulation and hardware, so a result in simulation means something on site.
+Kyne Robotics started as a robotics company. From 2027 it is also a members club, so the people building robots in London and Manchester have somewhere to meet outside a conference hall.
 
-*ARCHITECTURE*
+*WHY KYNE EXISTS*
 
-#### Built so nothing is rewritten for deployment
+#### Robotics is a small field that rarely gets together outside work
 
-The gap between simulation and a real robot is mostly software that changes on the way. We design the stack so the code you test is the code you install.
+The people building robots in the UK are spread thin, across start-ups and university labs. Most of them meet at conferences a few times a year, between talks.
+
+Sport and film are easy things to do with people you don't know yet. Kyne puts robotics people on the same court and in the same cinema, and the conversation turns to robots without anyone having to plan it.
+
+Membership is open to founders, engineers, researchers, students and anyone else who cares about the field. We start in London and Manchester in 2027.
+
+*HOW WE WANT IT TO FEEL*
+
+#### Easy to walk into on your own
 
 *01*
 
-##### One robot interface
+##### All levels
 
-Our software talks to the robot through the manufacturer's interface in every environment. On the Unitree G1 the controller sends motor targets at 500 Hz and reads joint states, in MuJoCo, in Isaac Sim and on the robot. On the AgiBot G2, a simulated GDK lets GDK code run on the simulated cell unchanged.
+Every session works for beginners and regulars alike. Nobody is there to win.
 
 *02*
 
-##### One safety layer
+##### Mixed company
 
-Every input, from a teleoperator to a trained policy, asks a mode manager for control. A control lease, a watchdog, an emergency stop gate and speed zones decide what moves, and only one process ever sends joint commands.
+A founder raising a first round can end up on court with a student finishing a robotics degree. That is the point of the club.
 
 *03*
 
-##### One model of the site
+##### No pitching
 
-One layout file generates the photoreal scene, the physics world, the colliders for the motion planner and the maps. A map made in one simulator is correct in the other, and a change to the site is made once.
+Talk about your work as much as you like, and leave the deck at home.
 
-*DEPLOYMENT AUTOMATION*
+*LONDON AND MANCHESTER*
 
-#### From demonstrations to a policy that has earned its place
+##### Opening 2027
 
-01 Site model
+Venues and dates go to the waitlist first.
 
-**Model the site and the robot**
+*WHO IT'S FOR*
 
-Generated from one layout file, with build checks for blocked doors and overlapping objects. The robot model comes from one source file for every simulator.
+#### You don't need a robotics job to join
 
-02 Demonstrate
+You need to care about the field and want to meet the people in it. The club is for:
 
-**Show the robot the task**
+- Founders of robotics companies, and people about to start one
 
-Teleoperation from a keyboard over SSH, a SpaceMouse or a webcam with hand tracking, with no VR headset needed. Scripted generators randomise product positions and labels for volume.
+- Engineers working on anything that ends up in a robot
 
-03 Record
+- Researchers and PhD students in robotics labs
 
-**Keep every frame in sync**
+- Students heading into robotics
 
-Head camera, depth, joint states and commands go to MCAP, then HDF5 and LeRobot-style datasets. The compressed profile records at about 1.1 MB/s, against 78 MB/s raw.
+- People who build robots at home
 
-04 Train
+- Anyone who follows the field closely
 
-**Learn the skill**
+*WHO RUNS IT*
 
-Imitation learning such as ACT and behaviour cloning for manipulation. PPO in MuJoCo MJX for locomotion and whole-body control, with 2,048 robots in parallel on one GPU and a teacher-student curriculum.
+#### Rakshith Bangalore Kumaraswamy
 
-05 Validate
+Kyne is run by Rakshith Bangalore Kumaraswamy, a robotics engineer in London with a background in humanoid R&D. He has trained neural policies for legged control and worked on actuator identification and the sim-to-real gap on platforms such as the Unitree H1-2.
 
-**Pass the gates**
+He built the AgiBot G2 pack-off cell and WardZero, and hosts the Unfiltered Robotics podcast.
 
-Each training stage has pass gates, and validation uses whole held-out episodes. The trainer keeps the checkpoint that passes, not the last one.
+[GitHub]
 
-06 Deploy
+[See the projects]
 
-**Move to the robot**
+*PROJECTS*
 
-Policies export to ONNX and run inside the same controller on every backend. The ROS 2 stack, with slam_toolbox, AMCL and Nav2, moves to the robot unchanged.
+#### The robotics work behind Kyne
 
-> A recorded demonstration, replayed from its data file. Commanded and measured arm joints agree within 0.0012 rad. AgiBot G2 pack-off cell.
+Before the club, Kyne Robotics built three simulation projects with AgiBot and Unitree humanoids: a perfume warehouse and boutique, a packing cell at the end of a factory line and a UK hospital. The case studies are still online, with what was tested and what was not.
 
-*DATA*
+[See the projects]
 
-#### Demonstrations you can audit
+#### Join the waitlist
 
-Every episode is a file you can open, replay and check. We redraw the robot from the recorded joints next to the camera frames, so a bad demonstration is caught before it reaches training.
+Free to join. We'll email you before the club opens in your city.
 
-The validation split uses complete episodes, so no frame of a validation episode leaks into the training data.
-
-> The mode manager at work. In HOLD the robot ignores velocity keys, and it moves again only after an explicit resume. WardZero, ROS 2 on MuJoCo at 500 Hz.
-
-*SAFETY*
-
-#### Seven modes, one decision maker
-
-The robot runs in one of seven modes, from DAMP, with the motors off, to HOLD, which stops it in place. A watchdog sets HOLD if the interface signal stops, and a hardware emergency stop has priority over every input.
-
-Speed zones on the map set the maximum speed in each area, so the robot slows near doors and in busy corridors.
-
-> Mapping while navigating. About 5.7 hours of simulated walking through the hospital and surgical wing, shown in 27 seconds. WardZero.
-
-*AUTONOMY*
-
-#### Standard navigation, measured against ground truth
-
-We use standard ROS 2 packages where they are good enough, and they usually are: slam_toolbox for mapping, AMCL for localisation and Nav2 for planning. Because the simulated building is exact, we can measure the map: in WardZero, 99.6% of mapped wall cells sit within 0.10 m of the true walls.
-
-*TOOLCHAIN*
-
-#### What we build with
-
-Open, widely used tools wherever we can, so your team can maintain what we leave behind. Everything runs headless in Docker, on a workstation or on cloud GPUs.
-
-*SIMULATION*
-
-- NVIDIA Isaac Sim
-
-- AgiBot Genie Sim
-
-- MuJoCo and MJX
-
-*ROBOTICS*
-
-- ROS 2 Jazzy
-
-- MoveIt 2
-
-- Nav2 and slam_toolbox
-
-*LEARNING*
-
-- PyTorch
-
-- PPO on MuJoCo MJX
-
-- ONNX for deployment
-
-*DATA AND TOOLS*
-
-- MCAP, HDF5, LeRobot format
-
-- Foxglove
-
-- Docker
-
-#### See the pipeline on a real project
-
-Each case study shows each stage, with the numbers and the limits.
-
-[See our work]
-
-[Talk to us]
+[Join the waitlist]
 
 ---
 
-## Page: Work (`work.html`)
+## Page: What we do (`activities.html`)
+
+Browser title: What we do: Kyne Robotics  
+Meta description: Badminton, padel, a running club and private cinema screenings for people in robotics, in London and Manchester from 2027.
+
+*WHAT WE DO*
+
+### Badminton, padel, a running club and a private cinema
+
+Each one is an easy way to spend a couple of hours with people who build robots. You don't need to be good at any of them.
+
+*01*
+
+#### Badminton
+
+Doubles on indoor courts. We rotate partners between games, so by the end of a session you have played with, and against, most of the people there.
+
+- All levels, from first-timers to club players
+
+- Partners rotated between games
+
+*02*
+
+#### Padel
+
+Padel is played in pairs, on a court smaller than a tennis court, with glass walls you can play the ball off. It is quick to pick up, which makes it a good game for four people who have never played together.
+
+- Every game is a group of four
+
+- Good for complete beginners
+
+*03*
+
+#### Running club
+
+Group runs at a conversational pace, on routes in London and Manchester. Nobody gets left behind, and the talking carries on after the run.
+
+- A pace you can talk at
+
+- Beginners welcome
+
+*04*
+
+#### Private screenings
+
+We book a private cinema screen for members. Some films are about robots and the people who build them, and plenty are about neither. There is time to talk before the film and after it.
+
+- A screen booked for members only
+
+- Time to talk before and after
+
+#### London and Manchester, from 2027
+
+Venues and dates go to the waitlist first. Tell us which activities you want when you join, and we'll plan around the answers.
+
+[Join the waitlist]
+
+---
+
+## Page: Join the waitlist (`join.html`)
+
+Browser title: Join the waitlist: Kyne Robotics  
+Meta description: Join the waitlist for Kyne Robotics, a members club for people in robotics in London and Manchester, opening in 2027.
+
+*LONDON AND MANCHESTER, 2027*
+
+### Join the waitlist
+
+Kyne opens in London and Manchester in 2027. Join now and we'll email you before sessions start in your city.
+
+*YOUR DETAILS*
+
+*FIRST NAME*
+
+*EMAIL*
+
+Field: City
+
+*LONDON*
+
+*MANCHESTER*
+
+*SOMEWHERE ELSE*
+
+*IF SOMEWHERE ELSE, WHERE?*
+
+*WHAT DO YOU DO IN ROBOTICS?*
+
+Field: Which activities interest you?
+
+*BADMINTON*
+
+*PADEL*
+
+*RUNNING CLUB*
+
+*PRIVATE SCREENINGS*
+
+We'll only email you about the club, and you can unsubscribe from any email. Your details are stored with Kit, the email service we use.
+
+[Join the waitlist]
+
+*WHAT HAPPENS NEXT*
+
+- You may get an email asking you to confirm. Confirm it, or we can't send you anything.
+
+- Before the club opens, we email the waitlist with venues, dates and how membership works.
+
+- You choose the sessions you want in your city.
+
+*QUESTIONS*
+
+hello@kynerobotics.com
+
+Based in London. The club opens in London and Manchester in 2027.
+
+*QUESTIONS*
+
+#### Before you join
+
+**Q:** Does it cost anything?
+
+Joining the waitlist is free. We'll explain how membership works, including any fees, before the club opens.
+
+**Q:** Do I need to work in robotics?
+
+No. The club is built around people who do, but if you follow the field closely or build things at home, you are welcome.
+
+**Q:** Do I need to be good at sport?
+
+No. Every activity is open to beginners, and the screenings need no skill at all.
+
+**Q:** When and where does it start?
+
+In London and Manchester, in 2027. Venues and dates go to the waitlist first.
+
+**Q:** What if I'm not in London or Manchester?
+
+Join anyway and choose Somewhere else. It helps us decide where to go next.
+
+**Q:** Can my company or venue get involved?
+
+Yes. If you run a venue or your company wants to support the club, get in touch .
+
+---
+
+## Page: Contact (`contact.html`)
+
+Browser title: Contact: Kyne Robotics  
+Meta description: Get in touch with Kyne Robotics about venues, partnerships, press or the members club.
+
+*CONTACT*
+
+### Get in touch
+
+For venues, partnerships, press or a question about the club. If you want to join, the waitlist is the quickest way in.
+
+*MESSAGE*
+
+*NAME*
+
+*EMAIL*
+
+*ORGANISATION (OPTIONAL)*
+
+*WHAT IS IT ABOUT?*
+
+*MESSAGE*
+
+We use your details only to reply to your message.
+
+[Send message]
+
+*DIRECT*
+
+hello@kynerobotics.com
+
+Based in London. The club opens in London and Manchester in 2027.
+
+*WANT TO JOIN?*
+
+The waitlist takes a minute, and it is the first place we share venues and dates.
+
+[Join the waitlist]
+
+---
+
+## Page: Projects (`work.html`)
 
 Browser title: Work: Kyne Robotics  
 Meta description: Two Kyne Robotics projects: an AgiBot G2 pack-off cell for an end-of-line packing station, and WardZero, a simulated UK hospital where a Unitree G1 trains.
 
-*WORK*
+*PROJECTS*
 
 ### Three sites, one way of working
 
-We built these projects to show how we work: a perfume warehouse and boutique, a packing line in a factory and a hospital, with wheeled humanoids in two and a bipedal humanoid in the third. All are at the simulation stage, and each case study says exactly what has and has not been tested.
+Before the club, Kyne Robotics built these three projects: a perfume warehouse and boutique, a packing line in a factory and a hospital, with wheeled humanoids in two and a bipedal humanoid in the third. All are at the simulation stage, and each case study says exactly what has and has not been tested.
 
 *RETAIL AND LOGISTICS*
 
@@ -674,7 +461,7 @@ A simulated hospital where robots train before they meet patients. It has a surg
 
 #### The same habits on every project
 
-Different robots and different buildings, built the same way. These habits are what we bring to your site.
+Different robots and different buildings, built the same way. These are the habits behind all three.
 
 *01*
 
@@ -696,21 +483,172 @@ Every figure has a method behind it, and every page has a status section that li
 
 *NEXT*
 
-#### Your site could be the next project
+#### Meet the people building robots
 
-Work with us to build the simulation assets for your use case and test the robot before you commit to hardware.
+Kyne Robotics is starting a members club for robotics founders, engineers, students and enthusiasts, in London and Manchester from 2027.
 
-[Work with us]
+[About the club]
 
 #### Want to see a project in more detail?
 
 We are happy to walk you through any of them, including the parts that are not finished.
 
-[Talk to us]
+[Get in touch]
 
 ---
 
-## Page: Case study: AgiBot G2 pack-off cell (`work-packoff-cell.html`)
+## Page: Project: Fragrance Castle (`work-fragrance-castle.html`)
+
+Browser title: Fragrance Castle: Kyne Robotics  
+Meta description: Case study: two AgiBot G2 humanoids and an AMR restock a perfume warehouse, pack online orders and refill a luxury boutique for Fragrance Castle, in a full simulated site built to Singapore building rules.
+
+*CASE STUDY: RETAIL AND LOGISTICS*
+
+### Humanoids from the loading dock to the boutique shelf
+
+For Fragrance Castle, two AgiBot G2 humanoids and a mobile robot restock a perfume warehouse, pack online orders and refill a luxury boutique.
+
+Pause video
+
+**Client:**
+
+Fragrance Castle, perfume online and in a boutique
+
+**Robots:**
+
+2 × AgiBot G2 (five-finger hands, suction tool) and an AMR with a tray trolley
+
+**Simulator:**
+
+NVIDIA Isaac Sim 6.0.1, RTX real-time path tracing
+
+**Stage:**
+
+Simulation film. No test on a real robot yet
+
+*THE JOB*
+
+#### One stock of perfume, three ways out of the building
+
+A perfume business moves the same small boxes again and again. Master cartons arrive on pallets and are opened and shelved. Online orders are picked, packed and sealed. The boutique runs low and needs a top-up, with the tester bottles back in front of the boxes.
+
+All of this happens in spaces built for people: racks, packing benches and shop cabinets. Humanoids fit those spaces without a rebuild. The project shows the whole chain on one site, with every lift and reach inside what an AgiBot G2 can really do.
+
+> Site plan. Generated from the same layout file as the 3D scene. Routes, stations, exits and travel distances.
+
+*THE SITE*
+
+#### A real building, drawn to the fire code
+
+The whole site was built before any robot moved: a 50 × 30 m warehouse hall with a 10 m clear height and eight rack aisles, a packing line, a mezzanine office with a glass view of the floor, and an open-sided covered linkway to a 20 × 15 m boutique.
+
+The layout follows Singapore building rules. The worst travel distance to an exit is 17.4 m in the hall, against a two-way limit of 40 m, and 16.4 m in the boutique, against a one-way limit of 16.7 m. One Python file holds every position, and the drawings, the scene and the tests all read it.
+
+*ROBOTS*
+
+#### Two G2s, two kinds of hand
+
+G2-H has two Shadow Hand E3M5 five-finger hands. It lifts and opens cartons, packs orders and handles the glass testers in the boutique. G2-S has a suction tool and handles the perfume boxes. An AMR carries a tray trolley between the racks, the packing line and the boutique.
+
+> Opening a master carton. Each grasp is solved for its prop, with every fingertip contact at 0.71 to 0.80 mm.
+
+> Boutique restock. Tester aside, new boxes behind, tester back in front.
+
+*MASTER CARTON*
+
+**8 kg**
+
+12 perfumes in a 32 × 32 × 42 cm carton, under the G2 limit of 10 kg with two arms. The first carton size broke the limit, so the carton was changed.
+
+*SHELF BAND*
+
+**0.30–1.60 m**
+
+pick and place heights in the warehouse, measured on the simulated G2 before the racks were frozen.
+
+*SUCTION HOLD*
+
+**<10 −9 m**
+
+drift of a perfume box on the G2-S suction cup while it moves.
+
+*HOW IT WAS BUILT*
+
+#### Every frame is checked before it renders
+
+The project ran as a systems engineering V-model: needs, requirements, a site layout, five feasibility studies, then four asset packages built in parallel. Each phase passed a gate, checked from evidence, before the next one started.
+
+> Build and render pipeline. A shot that fails the validator goes back to the bake. It is never rendered with a defect.
+
+##### A validator that learned from a review
+
+The first rough cut passed the automatic checks. A review still found four defects: arms through each other, a board pushed through the wire mesh of the recycling cage, a wrist flip and a time jump in one camera angle. Voxel checks cannot see thin parts such as cardboard and wire.
+
+The validator was rebuilt around those four cases. They are now regression tests that must fail. An exact crossing test checks thin geometry, and a shot fails for an IK error above 10 mm, a joint flip or a time splice. Motion follows a slow profile: at most 40% of joint speed and 0.05 m/s for the last 6 cm of a placement.
+
+##### Rendered overnight on one GPU
+
+Isaac Sim renders each shot with RTX real-time path tracing at 1080p and 32 subframes, in 2.6 to 3.3 s per frame. The boutique shots take 6.6 s per frame, because glass, coloured liquid and brass need 12 light bounces to look right.
+
+The racks hold 31,200 instanced stock boxes at no extra memory cost. The full film rendered overnight on one RTX 3070 with 8 GB, and a watchdog stops any render job that hangs on the GPU.
+
+*SHOTS THROUGH THE GATE*
+
+**16/16**
+
+every shot passed the collision and motion checks with zero exemptions. None was dropped.
+
+*AUTOMATED TESTS*
+
+**314**
+
+on the layout, the assets, the scene assembly and the validator itself.
+
+*FILM*
+
+**120 s**
+
+2,880 frames at 1080p and 24 fps, delivered with stills, a title card and banners.
+
+*THE FILM*
+
+#### Inbound, online order, boutique
+
+A carton arrives and is opened and shelved. An order is picked, packed and sealed. Then the AMR and G2-H take the linkway to the boutique and restock the display.
+
+> The full film, 16 shots. The robot motion is staged and checked against the G2 limits. It is not a trained policy.
+
+> Inbound. G2-H lifts an 8 kg master carton with two hands.
+
+> Online order. G2-S picks into the AMR trolley.
+
+> Packing. G2-H packs the order before the tape sealer.
+
+*STATUS*
+
+Simulation film, delivered. All results on this page come from simulation. No real robot did these tasks, and the site plan has not had a professional building review.
+
+In one shot the hand releases a box 16.5 cm above its rest position, because the fingers need clearance at the carton wall. A suction placement by G2-S would bring that to about 1 cm. An independent review against the original needs and requirements is next.
+
+The Fragrance Castle name and logo belong to Fragrance Castle. The renders use the AgiBot G2 model from Genie Sim (CC BY-NC-SA 4.0), the Shadow Hand E3M5 from MuJoCo Menagerie (Apache 2.0), Unitree H2 and R1 descriptions (BSD 3-Clause), NVIDIA Isaac Sim character assets, Poly Haven and ambientCG textures (CC0) and NVIDIA Isaac Sim.
+
+*NEXT CASE STUDY*
+
+#### AgiBot G2 pack-off cell: a humanoid at the end of a packing line
+
+[Read case study]
+
+#### Questions about this project?
+
+Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
+
+[Get in touch]
+
+[Join the waitlist]
+
+---
+
+## Page: Project: AgiBot G2 pack-off cell (`work-packoff-cell.html`)
 
 Browser title: AgiBot G2 pack-off cell: Kyne Robotics  
 Meta description: Case study: an AgiBot G2 wheeled humanoid packs sealed bags into cartons at the end of a packing line, in a full simulated end-of-line cell with teleoperation, data generation and training.
@@ -825,17 +763,17 @@ Code: agibot-g2-humanoid-packoff-cell , Apache-2.0, for non-commercial use. The 
 
 [Read case study]
 
-#### Running a manual packing station?
+#### Questions about this project?
 
-We can model your line and show what a humanoid can and cannot do at it, before you buy one.
+Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
 
-[Talk to us]
+[Get in touch]
 
-[Work with us]
+[Join the waitlist]
 
 ---
 
-## Page: Case study: WardZero (`work-wardzero.html`)
+## Page: Project: WardZero (`work-wardzero.html`)
 
 Browser title: WardZero: Kyne Robotics  
 Meta description: Case study: WardZero, a simulated UK hospital with a surgical wing, a ward, an A&E, fire doors and bed lifts, where a Unitree G1 humanoid trains in Isaac Sim and MuJoCo.
@@ -1016,159 +954,13 @@ Code: hospital-sim and its component repositories, Apache-2.0. The renders show 
 
 [Read case study]
 
-#### Planning robots for a hospital or a care setting?
+#### Questions about this project?
 
-We can model your building, its doors and its lifts, and test a robot's routes before it sets foot on a ward.
+Ask how it was built, including the parts that are not finished. And if you work in robotics, the Kyne club opens in London and Manchester in 2027.
 
-[Talk to us]
+[Get in touch]
 
-[Work with us]
-
----
-
-## Page: Company (`company.html`)
-
-Browser title: Company: Kyne Robotics  
-Meta description: Kyne Robotics builds software that automates localised humanoid deployment, with engineers who install and support it on site.
-
-*COMPANY*
-
-### We build localised deployment automation for humanoids
-
-Kyne Robotics makes Unitree, AgiBot and other off-the-shelf humanoids do useful work. Our software adapts each robot to a specific site and trains it for the job, and our engineers integrate it on site.
-
-*WHY KYNE EXISTS*
-
-#### Robots you can order still need someone to make them useful
-
-Humanoid hardware is now something you can buy. What arrives is a capable machine with a walking controller and an SDK.
-
-Getting it to pack a carton at the end of a line, or to push through a fire door and wait for a lift, is a separate piece of work. It takes task software, trained policies, a safety layer and days on site with the people who run the process, and it is the piece most buyers underestimate.
-
-Kyne does that piece, and automates as much of it as possible: the site model, the training data, the training and the tests. We work across manufacturers, so whichever robot fits your task, our software makes it work in your building.
-
-*HOW WE WORK*
-
-#### Five habits we bring to every site
-
-*01*
-
-##### Start in simulation
-
-We test your task on a model of your site before a robot is bought or moved. A problem found there is far cheaper to fix than one found on the floor.
-
-*02*
-
-##### Use the real interface from day one
-
-Code written against the manufacturer's SDK in simulation runs on the robot without a rewrite.
-
-*03*
-
-##### Say where every number came from
-
-Each figure we publish comes with its method and the stage it was measured at.
-
-*04*
-
-##### Be clear about the limits
-
-Simulation is weak on soft goods and on people. We say so, and we test those parts on hardware early.
-
-*05*
-
-##### Pick the robot for the task
-
-We are not tied to a manufacturer, and sometimes the right answer is a conveyor.
-
-*BASED IN LONDON*
-
-##### On site when it matters
-
-Simulation and training run on our workstations and on cloud GPUs. Integration happens at your site, in person.
-
-*FOUNDER*
-
-#### Rakshith Bangalore Kumaraswamy
-
-Kyne is led by Rakshith Bangalore Kumaraswamy, a robotics engineer with a background in humanoid R&D. He has trained neural policies for legged control and worked on actuator identification and the sim-to-real gap on platforms such as the Unitree H1-2.
-
-He built the AgiBot G2 pack-off cell and WardZero, and hosts the Unfiltered Robotics podcast.
-
-[GitHub]
-
-[See the projects]
-
-#### Who we want to hear from
-
-Operations and engineering leads weighing up humanoids, teams with a robot that is not yet doing its job, and manufacturers looking for an application partner.
-
-[Talk to us]
-
----
-
-## Page: Contact (`contact.html`)
-
-Browser title: Contact: Kyne Robotics  
-Meta description: Tell Kyne Robotics about your site and the job you want a robot to do. We reply personally and usually suggest a simulation study first.
-
-*CONTACT*
-
-### Tell us about your site
-
-Whether you want to build simulation assets for your use case or you already have a robot that needs to do a job, start here.
-
-*ENQUIRY*
-
-*NAME*
-
-*WORK EMAIL*
-
-*COMPANY*
-
-*ROLE*
-
-*WHAT ARE YOU LOOKING AT?*
-
-Field: Do you have a robot yet?
-
-*NOT YET*
-
-*EVALUATING MODELS*
-
-*ORDERED*
-
-*ON SITE*
-
-*SITE AND INDUSTRY*
-
-*THE JOB YOU WANT A ROBOT TO DO*
-
-We use your details only to reply to this enquiry.
-
-[Send enquiry]
-
-*WHAT HAPPENS NEXT*
-
-- We read your note and reply personally.
-
-- A call about the site, the task and the constraints.
-
-- A proposal. Usually a simulation study first, or a scoped project if you already have hardware.
-
-*DIRECT*
-
-hello@kynerobotics.com
-
-Based in London. We travel to client sites for integration work.
-
-#### Not ready to talk yet?
-
-Read how we work with you, or look at our projects in detail.
-
-[Work with us]
-
-[Our work]
+[Join the waitlist]
 
 ---
 
@@ -1179,51 +971,53 @@ Meta description:
 
 *404*
 
-### This door does not lead anywhere
+### This page is out of bounds
 
-The page you asked for is not here. It may have moved.
+The page you asked for is not here. It may have moved when the site changed.
 
 [Go to the home page]
 
-[Talk to us]
+[Join the waitlist]
 
 ---
 
 ## Shared footer
 
-Software that automates localised humanoid deployment.
+A members club for people who build robots.
 
-#### Services
+#### The club
 
-- Application software
+- Why Kyne exists
 
-- Policy training
+- Who it's for
 
-- On-site integration
+- Who runs it
 
-#### Work with us
+#### What we do
 
-- How it works
+- Badminton
 
-- What you get
+- Padel
+
+- Running club
+
+- Private screenings
+
+#### Join
+
+- Join the waitlist
 
 - Questions
 
-#### Work
+- Contact
+
+#### Projects
 
 - Fragrance Castle
 
 - AgiBot G2 pack-off cell
 
 - WardZero
-
-#### Company
-
-- Technology
-
-- About
-
-- Contact
 
 - GitHub
 

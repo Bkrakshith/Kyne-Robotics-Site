@@ -1,5 +1,5 @@
 // Kyne Robotics site behaviour: header state, mobile menu, reveal on scroll,
-// videos that play only while visible, hero pause control and the contact form.
+// videos that play only while visible, hero pause control, the contact form and the waitlist forms.
 (function () {
   "use strict";
 
@@ -119,15 +119,12 @@
       if (!form.reportValidity()) return;
       var data = new FormData(form);
       var lines = [];
-      var labels = {
-        name: "Name", email: "Email", company: "Company", role: "Role",
-        interest: "Interested in", robot: "Robot status", site: "Site and industry", message: "Message"
-      };
+      var labels = { name: "Name", email: "Email", organisation: "Organisation", topic: "About", message: "Message" };
       Object.keys(labels).forEach(function (key) {
         var value = (data.get(key) || "").toString().trim();
         if (value) lines.push(labels[key] + ": " + value);
       });
-      var subject = "Enquiry from " + (data.get("company") || data.get("name") || "the website");
+      var subject = (data.get("topic") || "Message") + " from " + (data.get("name") || "the website");
       var href = "mailto:" + form.dataset.email +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(lines.join("\n\n"));
@@ -140,4 +137,57 @@
       }
     });
   }
+
+  // Waitlist forms post to the Kit form named in data-kit-form. Kit answers in JSON:
+  // "success", "quarantined" (its bot check, which we open for the visitor) or "failed".
+  document.querySelectorAll("form[data-kit-form]").forEach(function (wl) {
+    var status = wl.querySelector(".form__status");
+    var button = wl.querySelector("button[type=submit]");
+    function say(text, isError) {
+      if (!status) return;
+      status.textContent = text;
+      status.classList.toggle("is-error", !!isError);
+      status.classList.add("is-visible");
+    }
+    wl.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!wl.reportValidity()) return;
+      var data = new FormData(wl);
+      var body = new FormData();
+      body.append("email_address", (data.get("email") || "").toString().trim());
+      var city = (data.get("city") || "").toString();
+      var elsewhere = (data.get("city_other") || "").toString().trim();
+      if (city === "Somewhere else" && elsewhere) city += ": " + elsewhere;
+      var fields = {
+        first_name: (data.get("first_name") || "").toString().trim(),
+        city: city,
+        role: (data.get("role") || "").toString(),
+        interests: data.getAll("interest").join(", ")
+      };
+      Object.keys(fields).forEach(function (key) {
+        if (fields[key]) body.append("fields[" + key + "]", fields[key]);
+      });
+      if (button) button.disabled = true;
+      say("Adding you to the waitlist…");
+      fetch("https://app.kit.com/forms/" + wl.dataset.kitForm + "/subscriptions", {
+        method: "POST", body: body, headers: { Accept: "application/json" }
+      })
+        .then(function (res) { return res.json(); })
+        .then(function (json) {
+          if (json.status === "success") {
+            wl.reset();
+            say("You're on the waitlist. If an email arrives asking you to confirm, confirm it so we can reach you.");
+          } else if (json.status === "quarantined" && json.url) {
+            say("One more step: Kit, our email provider, needs a quick check that you're not a bot. Opening it now.");
+            window.location.href = json.url;
+          } else {
+            throw new Error("failed");
+          }
+        })
+        .catch(function () {
+          say("That didn't go through. Try again, or email hello@kynerobotics.com and we'll add you ourselves.", true);
+        })
+        .then(function () { if (button) button.disabled = false; });
+    });
+  });
 })();

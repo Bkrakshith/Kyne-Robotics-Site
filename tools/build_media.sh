@@ -18,23 +18,10 @@ PACKOFF="${PACKOFF:-$ROOT/../packoff-pages}"
 PACKOFF_DOCS="${PACKOFF_DOCS:-$ROOT/../agibot-g2-humanoid-packoff-cell/docs/media}"
 WARDZERO="${WARDZERO:-$ROOT/../wardzero}"
 OUT="$ROOT/assets/media"
-mkdir -p "$OUT/packoff" "$OUT/wardzero" "$OUT/home"
+mkdir -p "$OUT/packoff" "$OUT/wardzero"
 
 X264=(-c:v libx264 -preset slow -pix_fmt yuv420p -movflags +faststart -an)
 
-# Home hero: the G1 walks a WardZero corridor, then the G2 drives into the pack-off cell.
-# Segment A is the Isaac Sim panel of the WardZero backend clip, without the telemetry around it.
-ffmpeg -v error -y \
-  -ss 3 -t 10 -i "$WARDZERO/static/videos/04_isaac_backend.mp4" \
-  -ss 1 -t 8 -i "$PACKOFF/static/videos/01_packing_overview.mp4" \
-  -filter_complex "\
-[0:v]crop=1312:738:44:38,scale=1280:720,fps=30,setsar=1,format=yuv420p[a];\
-[1:v]scale=1280:720,fps=30,setsar=1,format=yuv420p[b];\
-[a][b]xfade=transition=fade:duration=1:offset=9,fade=t=in:st=0:d=0.6,fade=t=out:st=16.4:d=0.6[v]" \
-  -map "[v]" "${X264[@]}" -crf 27 "$OUT/home/hero.mp4"
-# VP9 copy for browsers without H.264 (some Linux builds of Chromium)
-ffmpeg -v error -y -i "$OUT/home/hero.mp4" -c:v libvpx-vp9 -b:v 0 -crf 40 -row-mt 1 -deadline good -cpu-used 2 -an "$OUT/home/hero.webm"
-ffmpeg -v error -y -ss 6 -i "$OUT/home/hero.mp4" -frames:v 1 -q:v 3 "$OUT/home/hero.jpg"
 # A clean still of the G1 in the corridor, without the telemetry panels, for cards
 ffmpeg -v error -y -ss 19 -i "$WARDZERO/static/videos/04_isaac_backend.mp4" -frames:v 1 \
   -vf "crop=1312:738:44:38,scale=1280:720" -q:v 3 "$OUT/wardzero/g1_corridor.jpg"
@@ -79,12 +66,6 @@ for name in ["Cam_WardB1EnSuite", "Cam_Resus", "Fx_MainLiftBank", "Fx_StairDoor"
     jpg(ward / f"static/images/v2/{name}.jpg", out / f"wardzero/{name}.jpg", width=1280)
 jpg(ward / "static/images/wing_plan.png", out / "wardzero/wing_plan.jpg", width=1280)
 
-# Social preview image (1200 x 630) from the hero poster
-im = Image.open(out / "home/hero.jpg").convert("RGB")
-w, h = im.size
-crop_h = round(w * 630 / 1200)
-top = (h - crop_h) // 2
-im.crop((0, top, w, top + crop_h)).resize((1200, 630), Image.LANCZOS).save(out / "home/og.jpg", quality=82)
 PY
 
 # Fragrance Castle: the silent v2 master, a hero loop (aisle pick, sealer line, boutique) and two shot clips.

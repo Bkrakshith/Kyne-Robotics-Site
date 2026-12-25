@@ -11,14 +11,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = [
     ("index.html", "Home"),
-    ("services.html", "Services"),
-    ("work-with-us.html", "Work with us"),
-    ("technology.html", "Technology"),
-    ("work.html", "Work"),
-    ("work-packoff-cell.html", "Case study: AgiBot G2 pack-off cell"),
-    ("work-wardzero.html", "Case study: WardZero"),
-    ("company.html", "Company"),
+    ("club.html", "The club"),
+    ("activities.html", "What we do"),
+    ("join.html", "Join the waitlist"),
     ("contact.html", "Contact"),
+    ("work.html", "Projects"),
+    ("work-fragrance-castle.html", "Project: Fragrance Castle"),
+    ("work-packoff-cell.html", "Project: AgiBot G2 pack-off cell"),
+    ("work-wardzero.html", "Project: WardZero"),
     ("404.html", "Page not found"),
 ]
 SKIP = {"script", "style", "svg", "head", "select", "video"}
